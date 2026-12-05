@@ -19,6 +19,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 12 Rates | done 5 Dec 2026 | none yet (backlog) | Syllabus rows read from the project PDF (p 15, 35). Corrected the article's average-speed example: 140 km in 2 h 50 min is 49.4 km/h (the article's 49.5 comes from rounding the time to 2.83 h). Did not use the article's metal-bar density 7.5 kg/m³ (unrealistic). |
 | 13 Percentages | done 5 Dec 2026 | none yet (backlog) | Syllabus rows from the project PDF (p 15, 35); E1.13 adds reverse percentages and repeated percentage change. Article's n-times-a-year compound formula mentioned briefly (exam uses annual compounding). |
 | 14 Using a Calculator | done 5 Dec 2026 | none yet (backlog) | Syllabus rows from the project PDF (p 16, 35). Corrected the article's keying example: (23.45 + 16.78) ÷ (5.67 − 2.34) needs brackets round the numerator (12.08, not 28.49). |
+| 15 Time and Money | done 5 Dec 2026 | none yet (backlog) | Merged C1.15 + C1.16 (syllabus p 16, 36). Neither saved article has a video. Timetable times use non-breaking spaces so they do not wrap at 375 px. |
 
 ## Quizzes
 | Topic | Status |
@@ -31,9 +32,11 @@ Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: vide
   - L12 Rates: no video confirmed. Corbettmaths speed-distance-time o8DSb6D-0fw is 13:52 and dOnpaBN5DAk 17:52 (both too long); dHVK7IeLGT8 unreadable. Find a speed/density video under 10:00.
   - L13 Percentages: saved article links AL0-0f9azNo (Finding a Percent of a Number, Math with Mr. J) and jAcDJDjQk2g (Percent of Change, Math with Mr. J); YouTube bot page hid the lengths. Check both.
   - L14 Using a Calculator: saved article links JjvDmqD_5DQ; WebFetch blocked (redirect). Check it.
+  - L15 Time and Money: no video in either saved article; find one on time zones/timetables and one on currency conversion.
 
 ## Textbook page queries
 - L7 Indices I: the course article for C1.7 gives pages 189-192, the same pages as E1.17 Exponential growth; one is probably a slip. Check against the book.
+- L15 Money: the C1.16 article gives pages 31-45, which overlaps the Percentages (28-35), Rates/Time (36-40) and Calculator (42-46) pages; probably too wide. Time (C1.15) is given as 36-40, overlapping Rates (36-38). Check against the book.
 
 ## Cartridge
 Not built yet (built after Quiz 9; partial test builds allowed).
