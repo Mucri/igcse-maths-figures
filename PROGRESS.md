@@ -8,6 +8,7 @@ Pace: 10 lessons per day (Africa/Nairobi date). The scheduled task checks every 
 | 1 Types of Number | done 5 Dec 2026 (pilot, not counted in the daily 10) | 3 checked | Wix video 4sGdVSdckbk is 12:08, replaced |
 | 2 Sets | done 5 Dec 2026 | none yet (gap) | YouTube watch pages could not be read this run (fetch-service rate limit on youtube.com; no Chrome), so no length could be confirmed. Wix video NX67x1d4k5Y to check next run. Syllabus rows read 5 Dec. |
 | 3 Powers and Roots | done 5 Dec 2026 | none yet (gap) | YouTube rate-limited for the fetch service this run; Wix article has no video (only Khan Academy page link). Find videos next run. |
+| 4 Fractions, Decimals and Percentages | done 5 Dec 2026 | none yet (gap) | Saved Wix article has a video placeholder but no captured link; YouTube rate-limited this run. Recurring-decimal dots drawn with an inline-block span (combining dots render badly). |
 
 ## Quizzes
 | Topic | Status |
