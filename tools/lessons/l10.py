@@ -108,7 +108,7 @@ prac = practice([
      p("Calculate the upper bound and the lower bound of (x − y) ÷ y. Give your answers correct to 3 significant figures."),
      "(x − y) ÷ y = x ÷ y − 1, which is largest for the largest x and smallest y. Upper bound = (12.65 − 4.25) ÷ 4.25 = 1.976&hellip; = <strong>1.98</strong>. Lower bound = (12.55 − 4.35) ÷ 4.35 = 1.885&hellip; = <strong>1.89</strong>")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: limits of accuracy, upper and lower bounds", pages="14&ndash;18")])
+book = bookrefs([{'section': 'Section 1.3 <em>Approximations and estimation</em>: measurements and bounds', 'pages': '15&ndash;17', 'examples': 'Examples 1&ndash;3 on page 15', 'exercise': 'Exercise 12 (page 16) and Exercise 13 (page 17)'}])
 res = resources(book, "C1.10 / E1.10", "14 (Core) and 34 (Extended)")
 
 parts = [obj, intro, s1, s2, vids, mis, apps, summ, prac, res, end_badge(N),

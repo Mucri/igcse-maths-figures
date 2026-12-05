@@ -100,8 +100,7 @@ prac = practice([
      p("(b) A light-year is the distance light travels in 365.25 days. Work out one light-year in kilometres. Give your answer in standard form, correct to 3 significant figures."),
      "(a) 1.496 × 10<sup>8</sup> ÷ 3.0 × 10<sup>5</sup> = 498.67 s = <strong>8 minutes 19 seconds</strong> &nbsp;(b) 3.0 × 10<sup>5</sup> × 365.25 × 24 × 60 × 60 = 9.467&hellip; × 10<sup>12</sup> = <strong>9.47 × 10<sup>12</sup> km</strong>")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: standard form", pages="19&ndash;21",
-                      exercise="Exercise 15 (page 20), questions 1&ndash;10")])
+book = bookrefs([{'section': 'Section 1.4 <em>Standard form</em>', 'pages': '19&ndash;20', 'examples': 'Examples on pages 19 and 20', 'exercise': 'Exercise 15 and Exercise 16 (page 20)'}])
 res = resources(book, "C1.8 / E1.8", "14 (Core) and 33 (Extended)")
 
 parts = [obj, intro, s1, s2, vids, mis, apps, summ, prac, res, end_badge(N),

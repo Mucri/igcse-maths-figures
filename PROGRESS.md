@@ -16,11 +16,11 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 9 Estimation | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | Saved article embeds the same filesusr.com video page as C1.8 (unresolved this run). Corrected the article's price example (estimate is 13 + 8 + 15 = 36, not x 3). |
 | 10 Limits of Accuracy | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | Saved article links YouTube SC7cIlvnWmQ (Miss Curling Maths); length not confirmable this run (YouTube not reachable via fetch). Check next run. |
 | 11 Ratio and Proportion | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | Saved article links YouTube UcPVAh4igpI (BBC Bitesize search); length not confirmable this run. Check next run. |
-| 12 Rates | done 5 Dec 2026 | none yet (backlog) | Syllabus rows read from the project PDF (p 15, 35). Corrected the article's average-speed example: 140 km in 2 h 50 min is 49.4 km/h (the article's 49.5 comes from rounding the time to 2.83 h). Did not use the article's metal-bar density 7.5 kg/m³ (unrealistic). |
-| 13 Percentages | done 5 Dec 2026 | none yet (backlog) | Syllabus rows from the project PDF (p 15, 35); E1.13 adds reverse percentages and repeated percentage change. Article's n-times-a-year compound formula mentioned briefly (exam uses annual compounding). |
-| 14 Using a Calculator | done 5 Dec 2026 | none yet (backlog) | Syllabus rows from the project PDF (p 16, 35). Corrected the article's keying example: (23.45 + 16.78) ÷ (5.67 − 2.34) needs brackets round the numerator (12.08, not 28.49). |
-| 15 Time and Money | done 5 Dec 2026 | none yet (backlog) | Merged C1.15 + C1.16 (syllabus p 16, 36). Neither saved article has a video. Timetable times use non-breaking spaces so they do not wrap at 375 px. |
-| 16 Exponential Growth and Decay | done 5 Dec 2026 | none yet (backlog) | E1.17 only (syllabus p 36). The saved article is short; lesson built from its text (linear vs exponential table, paper folding, car depreciation, bubbles) plus syllabus. Paper-folding numbers checked (14 folds > 1 m, 42 folds > Earth-Moon distance, from 0.1 mm). |
+| 12 Rates | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | Syllabus rows read from the project PDF (p 15, 35). Corrected the article's average-speed example: 140 km in 2 h 50 min is 49.4 km/h (the article's 49.5 comes from rounding the time to 2.83 h). Did not use the article's metal-bar density 7.5 kg/m³ (unrealistic). |
+| 13 Percentages | done 5 Dec 2026 | 3 checked 5 Dec (Chrome) | Syllabus rows from the project PDF (p 15, 35); E1.13 adds reverse percentages and repeated percentage change. Article's n-times-a-year compound formula mentioned briefly (exam uses annual compounding). |
+| 14 Using a Calculator | done 5 Dec 2026 | 1 checked 5 Dec (Chrome) | Syllabus rows from the project PDF (p 16, 35). Corrected the article's keying example: (23.45 + 16.78) ÷ (5.67 − 2.34) needs brackets round the numerator (12.08, not 28.49). |
+| 15 Time and Money | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | Merged C1.15 + C1.16 (syllabus p 16, 36). Neither saved article has a video. Timetable times use non-breaking spaces so they do not wrap at 375 px. |
+| 16 Exponential Growth and Decay | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | E1.17 only (syllabus p 36). The saved article is short; lesson built from its text (linear vs exponential table, paper folding, car depreciation, bubbles) plus syllabus. Paper-folding numbers checked (14 folds > 1 m, 42 folds > Earth-Moon distance, from 0.1 mm). |
 
 ## Quizzes
 | Topic | Status |
@@ -36,9 +36,8 @@ Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: vide
   - L15 Time and Money: no video in either saved article; find one on time zones/timetables and one on currency conversion.
   - L16 Exponential Growth and Decay: saved article embeds filesusr.com/html/2b2e4b_d767b483cae16e027c4ea8ac7906fbf4.html (paper-folding video; same page as C1.8/C1.9). Resolve its YouTube id and check length.
 
-## Textbook page queries
-- L7 Indices I: the course article for C1.7 gives pages 189-192, the same pages as E1.17 Exponential growth; one is probably a slip. Check against the book. (L16 cites 189-192 as the article gives.)
-- L15 Money: the C1.16 article gives pages 31-45, which overlaps the Percentages (28-35), Rates/Time (36-40) and Calculator (42-46) pages; probably too wide. Time (C1.15) is given as 36-40, overlapping Rates (36-38). Check against the book.
+## Textbook references
+Resolved 5 Dec 2026: Brian supplied the textbook. Index of sections, worked-example pages and exercises (printed pages) is `textbook-index.md` in the private repo Mucri/igcse-maths-wix. Lessons 1-16 re-cited from it (L7 Indices = Section 5.4 pp 189-192 confirmed; L16 corrected to Section 1.6 pp 33-35 and p 13, the course article's 189-192 was a slip). Chapter exercise numbers restart per chapter, so cite section + exercise + page.
 
 ## Cartridge
 Not built yet (built after Quiz 9; partial test builds allowed).

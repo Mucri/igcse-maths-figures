@@ -74,4 +74,36 @@ V = {
      dict(id='0loUi7GI-wY', title='Simplifying Harder Ratios (Decimals, Mixed Units and 1:n)', channel='Cognito', length='5:27',
           section='1. Simplifying Ratios', look='Ratios with decimals, mixed units and the form 1 : n.'),
  ],
+
+ # L12-L16 checked 5 Dec 2026 (late) in Chrome; none over 10:00.
+ 12: [
+     dict(id='xLr0ElDc48I', title='How to find density, mass, and volume', channel='MooMooMath and Science', length='5:17',
+          section='2. Other Measures of Rate: Density, Pressure and Population Density', look=''),
+     dict(id='7fz-4BUDyqg', title='The Speed, Distance and Time trick', channel='Xcelerate Math', length='5:00',
+          section='3. Average Speed', look=''),
+ ],
+ 13: [
+     dict(id='MTxNPBupKMo', title='Percentage Increase and Decrease (Multiplier Method)', channel='Cognito', length='7:20',
+          section='2. Percentage Increase and Decrease', look=''),
+     dict(id='FBCs95Co_oU', title='Compound Interest - Corbettmaths', channel='corbettmaths', length='7:24',
+          section='3. Simple and Compound Interest', look=''),
+     dict(id='aG5zkrCiQpM', title='Reverse Percentages - Corbettmaths', channel='corbettmaths', length='6:54',
+          section='4. Reverse Percentages (Extended)', look=''),
+ ],
+ 14: [
+     dict(id='_0Qgh9eKKwA', title='10 Calculator Tricks YOU NEED Before your Maths Exam', channel='Brainstorm - Maths and Science', length='8:32',
+          section='1. Using a Calculator Efficiently', look='Check the keys on your own calculator model as you watch.'),
+ ],
+ 15: [
+     dict(id='SZv_a0fjDfE', title='How to Read Timetables', channel='EasyTeaching', length='8:20',
+          section='2. Timetables and Time Zones', look="A gentle start; the lesson's examples go further."),
+     dict(id='3ZopQfmTISw', title='Exchange Rates', channel='corbettmaths', length='5:46',
+          section='3. Calculating with Money', look=''),
+ ],
+ 16: [
+     dict(id='ElYCe9rpSsw', title='Exponential Growth and Decay Explained in 5 Mins', channel='The Practice Book', length='4:26',
+          section='1. Linear and Exponential Growth', look=''),
+     dict(id='oST-qv5TEdE', title='The Maths Prof: Exponential Growth & Decay IGCSE GCSE Exam Questions', channel='The Maths Prof', length='8:02',
+          section='2. Exponential Decay and Depreciation', look='Exam-style questions worked through.'),
+ ],
 }

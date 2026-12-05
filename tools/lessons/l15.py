@@ -135,8 +135,7 @@ prac = practice([
      p("(c) At London airport a drink costs 3.60 GBP. Work out this cost in Kenyan shillings."),
      "(a) Nairobi time 22 50 + 8 h 25 min = 07 15 the next day; London time 07 15 − 3 h = <strong>04 15</strong> &nbsp;(b) 650 × 165 = <strong>107 250 KES</strong> &nbsp;(c) 3.60 × 165 = <strong>594 KES</strong>")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: time, the 24-hour clock, timetables and time zones", pages="36&ndash;40"),
-                 dict(section="Chapter 1 <em>Number</em>: money, discounts, profit and loss, household finance and foreign exchange", pages="31&ndash;45")])
+book = bookrefs([{'section': 'Section 1.8 <em>Mixed problems</em>: time and timetables', 'pages': '40&ndash;41', 'exercise': 'Exercises 30&ndash;32 (pages 40&ndash;41)'}, {'section': 'Section 1.5 <em>Ratio and proportion</em>: foreign exchange', 'pages': '24&ndash;25', 'examples': 'Example on page 25', 'exercise': 'Exercise 19 (page 25)'}, {'section': 'Section 1.6 <em>Percentages</em>: simple interest, compound interest and income tax', 'pages': '32&ndash;35', 'examples': 'Examples on pages 33&ndash;35', 'exercise': 'Exercise 25 (page 33) and Exercise 27 (page 35)'}])
 res = resources(book, "C1.15 / E1.15 and C1.16 / E1.16", "16 (Core) and 36 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),

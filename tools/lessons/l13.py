@@ -130,7 +130,7 @@ prac = practice([
      p("(c) Starting from your answer to part (b), after how many complete years will the population first be more than 80 000?"),
      "(a) 52.70 ÷ 0.85 = <strong>62 dollars</strong> &nbsp;(b) 67 600 ÷ 1.04² = <strong>62 500</strong> &nbsp;(c) 62 500 × 1.04⁶ = 79 082 and 62 500 × 1.04⁷ = 82 246, so after <strong>7 years</strong>")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: percentages, percentage change, profit and loss, simple and compound interest, reverse percentages", pages="28&ndash;35")])
+book = bookrefs([{'section': 'Section 1.6 <em>Percentages</em>: percentages of quantities, percentage change, simple and compound interest', 'pages': '28&ndash;34', 'examples': 'Examples on pages 28, 29, 31, 33 and 34', 'exercise': 'Exercises 22&ndash;26 (pages 28&ndash;34)'}])
 res = resources(book, "C1.13 / E1.13", "15 (Core) and 35 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, s4, vids, mis, apps, summ, prac, res, end_badge(N),

@@ -119,7 +119,7 @@ prac = practice([
      p("(c) Mia works out √17.3 × 2.4 by first rounding √17.3 to 4.2. Calculate √17.3 × 2.4 correct to 3 significant figures and explain why Mia&rsquo;s answer is not accurate."),
      "(a) 45 min = 0.75 h, so 5.4 ÷ 0.75 = <strong>7.2 km/h</strong> &nbsp;(b) 7.2 ÷ 3.6 = <strong>2 m/s</strong> &nbsp;(c) <strong>9.98</strong>; Mia gets 4.2 × 2.4 = 10.08, because she rounded in the middle of the calculation (√17.3 = 4.159&hellip;)")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: using a calculator (order of operations, brackets, fractions, powers, standard form and interpreting the display)", pages="42&ndash;46")])
+book = bookrefs([{'section': 'Section 1.9 <em>Calculator</em>, including checking answers', 'pages': '42&ndash;46', 'examples': 'Examples on pages 43 and 44', 'exercise': 'Exercise 33 (page 43), Exercise 34 (page 44) and Exercise 35 (page 46)'}])
 res = resources(book, "C1.14 / E1.14", "16 (Core) and 35 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),

@@ -111,7 +111,7 @@ prac = practice([
      p("(c) Write these numbers in descending order: −1/4, −0.3, −2/7, −0.27."),
      "(a) −2, −1, 0, 1, 2 &nbsp;(b) (i) −8 &lt; 9 &nbsp;(ii) −0.5 &lt; −0.45 &nbsp;(c) −1/4 (−0.25), −0.27, −2/7 (−0.2857&hellip;), −0.3")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: ordering numbers, negative numbers and the symbols =, ≠, &gt;, &lt;, ≥, ≤", pages="7&ndash;14")])
+book = bookrefs([{'section': 'Section 1.2 <em>Number facts and sequences</em>', 'pages': '7'}, {'section': 'Section 5.5 <em>Inequalities</em>: inequality symbols', 'pages': '193&ndash;194', 'examples': 'Example on page 194'}])
 res = resources(book, "C1.5 / E1.5", "13 (Core) and 33 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),

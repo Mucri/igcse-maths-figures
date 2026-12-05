@@ -138,7 +138,7 @@ prac = practice([
      p("(c) Find the smallest positive integer m such that 540m is a cube number."),
      "(a) 540 = 2<sup>2</sup> × 3<sup>3</sup> × 5 &nbsp;(b) k = 15 (540 × 15 = 8100 = 90<sup>2</sup>) &nbsp;(c) m = 50 (540 × 50 = 27 000 = 30<sup>3</sup>)")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: types of number, factors, multiples, prime numbers, HCF and LCM", pages="2&ndash;6")])
+book = bookrefs([{'section': 'Section 1.2 <em>Number facts and sequences</em>: number facts (primes, factors, multiples, HCF and LCM, squares and cubes) and rational and irrational numbers', 'pages': '7&ndash;10', 'examples': 'Example on page 7', 'exercise': 'Exercise 5 (page 8) and Exercise 6 (page 10)'}])
 res = resources(book, "C1.1 / E1.1", "12 (Core) and 32 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),

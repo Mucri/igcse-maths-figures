@@ -112,7 +112,7 @@ prac = practice([
      p("(b) Ali then gives some of his money to Ben so that the ratio of Ali&rsquo;s money to Ben&rsquo;s money becomes 3 : 4. How much does Ali give to Ben?"),
      "(a) 5 − 3 = 2 parts = 42, so one part = 21 and the total is 8 × 21 = <strong>168 dollars</strong> (Ali 105, Ben 63). &nbsp;(b) 168 in the ratio 3 : 4 is 72 : 96, so Ali gives 105 − 72 = <strong>33 dollars</strong>")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: ratio and proportion, sharing in a ratio, map scales and best value", pages="21&ndash;28")])
+book = bookrefs([{'section': 'Section 1.5 <em>Ratio and proportion</em>: ratio, proportion and map scales', 'pages': '21&ndash;27', 'examples': 'Examples 1&ndash;3 (pages 21&ndash;22) and the examples on pages 23 and 26', 'exercise': 'Exercise 17 (page 22), Exercise 18 (page 23), Exercise 20 (page 26) and Exercise 21 (page 27)'}])
 res = resources(book, "C1.11 / E1.11", "15 (Core) and 34 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),

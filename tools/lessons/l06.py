@@ -150,7 +150,7 @@ prac = practice([
      p("(c) A water tank is 3/5 full. After 42 litres are used, it is 1/4 full. Work out the capacity of the tank."),
      "(a) (6 + 4) × 5 − 2 = 48 &nbsp;(b) 5 and −8 &nbsp;(c) 3/5 − 1/4 = 7/20 of the tank is 42 litres, so the capacity is 42 ÷ 7/20 = 42 × 20/7 = <strong>120 litres</strong>")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: arithmetic with whole numbers, negative numbers, fractions and decimals; order of operations", pages="2&ndash;7")])
+book = bookrefs([{'section': 'Section 1.1 <em>Arithmetic</em>: decimals, the order of operations, fractions and decimals', 'pages': '2&ndash;6', 'examples': 'Examples on pages 2, 4, 5 and 6', 'exercise': 'Exercises 1&ndash;4 (pages 2&ndash;6)'}, {'section': 'Section 2.2 <em>Directed numbers</em>', 'pages': '57&ndash;58', 'examples': 'Example on page 57', 'exercise': 'Chapter 2 Exercises 2 and 3 (pages 57&ndash;58)'}])
 res = resources(book, "C1.6 / E1.6", "14 (Core) and 33 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, s4, s5, vids, mis, apps, summ, prac, res, end_badge(N),

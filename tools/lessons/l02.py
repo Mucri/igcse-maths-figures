@@ -140,8 +140,7 @@ prac = practice([
      p("(a) Show that 4x + 10 = 42 and find x. &nbsp;(b) Find n(A) and n(B). &nbsp;(c) Find n(A′ ∪ B′)."),
      "(a) 2x + x + (x + 3) + 7 = 4x + 10 = 42, so x = 8. &nbsp;(b) n(A) = 3x = 24, n(B) = 2x + 3 = 19. &nbsp;(c) A′ ∪ B′ = (A ∩ B)′, so 42 − 8 = <strong>34</strong>")])
 
-book = bookrefs([dict(section="<em>Sets</em>: set notation, Venn diagrams with two and three sets, problems using Venn diagrams", pages="280&ndash;285",
-                      exercise="Exercise 1 (page 282), Exercise 2 (page 283) and Exercise 3 (page 284)")])
+book = bookrefs([{'section': 'Section 8.1 <em>Sets</em>', 'pages': '280&ndash;285', 'examples': 'Examples on pages 283&ndash;284', 'exercise': 'Exercise 1 (page 281), Exercise 2 (page 283) and Exercise 3 (page 284)'}])
 res = resources(book, "C1.2 / E1.2", "13 (Core) and 32 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),

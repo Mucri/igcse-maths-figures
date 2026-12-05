@@ -128,7 +128,7 @@ prac = practice([
      p("(c) Find the smallest positive integer n such that 2744n is a square number. Write down the square root of 2744n."),
      "(a) 2744 = 2<sup>3</sup> × 7<sup>3</sup> &nbsp;(b) 2 × 7 = 14 &nbsp;(c) every index must be even, so n = 2 × 7 = 14; 2744 × 14 = 38 416 = 2<sup>4</sup> × 7<sup>4</sup>, and √38 416 = 2<sup>2</sup> × 7<sup>2</sup> = 196")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: squares, cubes, square roots and cube roots, other powers and roots", pages="19&ndash;21")])
+book = bookrefs([{'section': 'Section 1.2 <em>Number facts and sequences</em>: square and cube numbers and their roots', 'pages': '7&ndash;8', 'examples': 'Example on page 7', 'exercise': 'Exercise 5 (page 8)'}, {'section': 'Section 5.4 <em>Indices</em>: other powers and roots', 'pages': '189&ndash;192', 'examples': 'Examples on pages 190&ndash;192', 'exercise': 'Exercise 13 (page 191)'}])
 res = resources(book, "C1.3 / E1.3", "13 (Core) and 32 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),

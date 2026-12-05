@@ -108,7 +108,7 @@ prac = practice([
      p("(c) Explain why this model may not be reliable for predicting the population in 50 years&rsquo; time."),
      "(a) √(9680 ÷ 8000) = √1.21 = 1.1, so <strong>10%</strong> &nbsp;(b) 9680 × 1.1³ = <strong>12 884</strong> &nbsp;(c) e.g. the growth rate is unlikely to stay constant for so long (space, jobs, housing and migration change)")])
 
-book = bookrefs([dict(section="Exponential growth and decay (compound growth, depreciation and population change)", pages="189&ndash;192")])
+book = bookrefs([{'section': 'Section 1.6 <em>Percentages</em>: compound interest, repeated growth and population growth', 'pages': '33&ndash;35', 'examples': 'Example on page 34', 'exercise': 'Exercise 26 (pages 34&ndash;35)'}, {'section': 'Section 1.2 <em>Number facts and sequences</em>: exponential sequences', 'pages': '13', 'examples': 'Example on page 13'}])
 res = resources(book, "E1.17", "36 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),

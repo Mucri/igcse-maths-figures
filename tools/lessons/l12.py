@@ -132,7 +132,7 @@ prac = practice([
      p("(c) Change your answer to part (b) into metres per second. Give your answer correct to 3 significant figures."),
      "(a) 150 ÷ 60 = 2.5 h, so it arrives at <strong>11 15</strong> &nbsp;(b) return time 150 ÷ 75 = 2 h; 300 km ÷ 4.5 h = <strong>66.7 km/h</strong> (66 2/3) &nbsp;(c) 66 2/3 ÷ 3.6 = <strong>18.5 m/s</strong>")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: speed, distance and time, and other rates (density, pressure, rates of pay, exchange rates)", pages="36&ndash;38")])
+book = bookrefs([{'section': 'Section 1.7 <em>Speed, distance and time</em>', 'pages': '36&ndash;39', 'examples': 'Examples 1 and 2 (page 36) and the example on page 39', 'exercise': 'Exercise 28 (page 37) and Exercise 29 (page 39)'}])
 res = resources(book, "C1.12 / E1.12", "15 (Core) and 35 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),

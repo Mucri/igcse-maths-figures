@@ -111,7 +111,7 @@ prac = practice([
      p("(b) A room has 4 walls, each 3.8 m long and 2.5 m high. One litre of paint covers 12 m<sup>2</sup>. Paint is sold in 2.5 litre tins. The walls need two coats. How many tins of paint must be bought?"),
      "(a) 158 ÷ 45 = 3.51&hellip;, so <strong>4 coaches</strong> &nbsp;(b) area = 4 × 3.8 × 2.5 × 2 = 76 m<sup>2</sup>; 76 ÷ 12 = 6.33&hellip; litres; 6.33&hellip; ÷ 2.5 = 2.53&hellip;, so <strong>3 tins</strong>")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: decimal places, significant figures and estimation", pages="14&ndash;18")])
+book = bookrefs([{'section': 'Section 1.3 <em>Approximations and estimation</em>: rounding and estimation', 'pages': '14 and 18', 'examples': 'Examples on pages 14 and 18', 'exercise': 'Exercise 11 (page 14) and Exercise 14 (page 18)'}])
 res = resources(book, "C1.9 / E1.9", "14 (Core) and 34 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),

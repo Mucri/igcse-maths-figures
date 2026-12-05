@@ -130,7 +130,7 @@ prac = practice([
      p("(b) Hence write 0.24" + D + " + 0.7" + D + " as a mixed number."),
      "(a) x = 0.2444&hellip;; 100x − 10x = 24.444&hellip; − 2.444&hellip; = 22, so 90x = 22 and x = 22/90 = 11/45. &nbsp;(b) 0.7" + D + " = 7/9 = 35/45, so 11/45 + 35/45 = 46/45 = <strong>1 1/45</strong>")])
 
-book = bookrefs([dict(section="Chapter 1 <em>Number</em>: fractions, decimals and percentages, including recurring decimals", pages="21&ndash;36")])
+book = bookrefs([{'section': 'Section 1.1 <em>Arithmetic</em>: fractions, and fractions and decimals (including recurring decimals)', 'pages': '4&ndash;6', 'examples': 'Examples 1 and 2 on pages 5&ndash;6', 'exercise': 'Exercise 3 (page 4) and Exercise 4 (page 6)'}, {'section': 'Section 1.6 <em>Percentages</em>', 'pages': '28', 'examples': 'Example on page 28', 'exercise': 'Exercise 22 (page 28)'}])
 res = resources(book, "C1.4 / E1.4", "13 (Core) and 33 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, s4, vids, mis, apps, summ, prac, res, end_badge(N),

@@ -106,7 +106,7 @@ prac = practice([
      p("(c) Given that 3<sup>−2</sup> × 9<sup>k</sup> = 27, find the value of k."),
      "(a) 2 × 1/2 = 1 &nbsp;(b) 2<sup>2x + 2</sup> = 2<sup>5</sup>, so 2x + 2 = 5 and x = 3/2 &nbsp;(c) 3<sup>−2 + 2k</sup> = 3<sup>3</sup>, so 2k − 2 = 3 and k = 5/2")])
 
-book = bookrefs([dict(section="<em>Indices</em>: rules of indices, zero, negative and fractional indices", pages="189&ndash;192")])
+book = bookrefs([{'section': 'Section 5.4 <em>Indices</em>: rules of indices, zero, negative and fractional indices', 'pages': '189&ndash;192', 'examples': 'Examples on pages 190, 191 and 192', 'exercise': 'Chapter 5 Exercise 12 (page 190), Exercise 13 (page 191) and Exercise 14 (page 192)'}])
 res = resources(book, "C1.7 / E1.7", "14 (Core) and 33 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),
