@@ -15,10 +15,14 @@ Pace: 10 lessons per day (Africa/Nairobi date). The scheduled task checks every 
 | 8 Standard Form | done 5 Dec 2026 | none yet (gap) | Saved article embeds a video via filesusr.com/html/2b2e4b_d767b483cae16e027c4ea8ac7906fbf4.html; that page needs a permission no one could answer in this unattended run, and YouTube is unreachable via fetch. Check next run. |
 | 9 Estimation | done 5 Dec 2026 | none yet (gap) | Saved article embeds the same filesusr.com video page as C1.8 (unresolved this run). Corrected the article's price example (estimate is 13 + 8 + 15 = 36, not x 3). |
 | 10 Limits of Accuracy | done 5 Dec 2026 | none yet (gap) | Saved article links YouTube SC7cIlvnWmQ (Miss Curling Maths); length not confirmable this run (YouTube not reachable via fetch). Check next run. |
+| 11 Ratio and Proportion | done 5 Dec 2026 | none yet (gap) | Saved article links YouTube UcPVAh4igpI (BBC Bitesize search); length not confirmable this run. Check next run. |
 
 ## Quizzes
 | Topic | Status |
 |---|---|
+
+## Video check backlog
+Run of 5 Dec 2026 (evening): WebFetch of youtube.com watch pages was rate-limited and then refused, Claude in Chrome was not available, and the filesusr.com embed page needed a permission no one could answer, so no video lengths could be confirmed. Lessons 2-11 were published without videos (the rule forbids unconfirmed videos). Candidates to check first: L2 NX67x1d4k5Y; L8/L9 filesusr embed 2b2e4b_d767b483cae16e027c4ea8ac7906fbf4; L10 SC7cIlvnWmQ; L11 UcPVAh4igpI. Add to tools/videos.py and re-render when confirmed.
 
 ## Cartridge
 Not built yet (built after Quiz 9; partial test builds allowed).
