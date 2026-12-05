@@ -16,6 +16,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 9 Estimation | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | Saved article embeds the same filesusr.com video page as C1.8 (unresolved this run). Corrected the article's price example (estimate is 13 + 8 + 15 = 36, not x 3). |
 | 10 Limits of Accuracy | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | Saved article links YouTube SC7cIlvnWmQ (Miss Curling Maths); length not confirmable this run (YouTube not reachable via fetch). Check next run. |
 | 11 Ratio and Proportion | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | Saved article links YouTube UcPVAh4igpI (BBC Bitesize search); length not confirmable this run. Check next run. |
+| 12 Rates | done 5 Dec 2026 | none yet (backlog) | Syllabus rows read from the project PDF (p 15, 35). Corrected the article's average-speed example: 140 km in 2 h 50 min is 49.4 km/h (the article's 49.5 comes from rounding the time to 2.83 h). Did not use the article's metal-bar density 7.5 kg/m³ (unrealistic). |
 
 ## Quizzes
 | Topic | Status |
@@ -23,6 +24,9 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 
 ## Video check backlog
 Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: videos for Lessons 2-11 checked (all 10:00 or shorter, embeddable) and added to tools/videos.py; lessons re-rendered. Cloud runs: if YouTube is unreachable, leave the gap here and it will be cleared the same way.
+
+- Cloud run 5 Dec 2026 (late): no Chrome; WebFetch of YouTube gives duration only (no playableInEmbed).
+  - L12 Rates: no video confirmed. Corbettmaths speed-distance-time o8DSb6D-0fw is 13:52 and dOnpaBN5DAk 17:52 (both too long); dHVK7IeLGT8 unreadable. Find a speed/density video under 10:00.
 
 ## Textbook page queries
 - L7 Indices I: the course article for C1.7 gives pages 189-192, the same pages as E1.17 Exponential growth; one is probably a slip. Check against the book.
