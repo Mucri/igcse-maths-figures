@@ -14,7 +14,7 @@ for i in range(3):
     for j in range(3):
         f.add('<rect x="%d" y="%d" width="%d" height="%d" fill="#EBF4FF" stroke="%s" stroke-width="3"/>' % (x0 + i * s, y0 + j * s, s, s, BLUE))
 f.text(x0 + 1.5 * s, 370, "side 3", 26, GREY, bold=False)
-rich(f, x0 + 1.5 * s, 420, [("3", False), ("2", True), ("\u00a0= 3 × 3 = 9", False)], 36, NAVY, "middle")
+rich(f, x0 + 1.5 * s, 420, [("3", False), ("2", True), ("\u2002= 3 × 3 = 9", False)], 36, NAVY, "middle")
 # isometric 2x2x2 cube
 ox, oy, a = 600, 200, 62
 c30, s30 = np.cos(np.pi / 6), np.sin(np.pi / 6)
@@ -32,7 +32,7 @@ for j in range(2):
     for k in range(2):
         poly([P(2, j, k), P(2, j + 1, k), P(2, j + 1, k + 1), P(2, j, k + 1)], "#F8D2A8")
 f.text(600, 370, "edge 2", 26, GREY, bold=False)
-rich(f, 600, 420, [("2", False), ("3", True), ("\u00a0= 2 × 2 × 2 = 8", False)], 36, NAVY, "middle")
+rich(f, 600, 420, [("2", False), ("3", True), ("\u2002= 2 × 2 × 2 = 8", False)], 36, NAVY, "middle")
 f.save(os.path.join(OUT, "fig3-1-square-and-cube.png"))
 
 # Figure 3.2: estimating roots on number lines

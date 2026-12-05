@@ -118,7 +118,9 @@ def rich(fig, x, y, parts, size=18, color=NAVY, anchor="start", bold=True):
         elif sup and up:
             spans.append('<tspan font-size="%d">%s</tspan>' % (int(size * 0.72), esc(txt)))
         elif up:
-            spans.append('<tspan dy="%d" font-size="%d">%s</tspan>' % (int(size * 0.45), size, esc(txt))); up = False
+            # rsvg drops leading spaces in a tspan, so turn them into a dx shift
+            lead = len(txt) - len(txt.lstrip(" \u00a0\u2002"))
+            spans.append('<tspan dy="%d" dx="%d" font-size="%d">%s</tspan>' % (int(size * 0.45), int(lead * size * 0.3), size, esc(txt.lstrip(" \u00a0\u2002")))); up = False
         else:
             spans.append('<tspan>%s</tspan>' % esc(txt))
     fig.add('<text x="%.1f" y="%.1f" font-family="%s" font-size="%s" font-weight="%s" fill="%s" text-anchor="%s" stroke="#ffffff" stroke-width="5" paint-order="stroke">%s</text>'
