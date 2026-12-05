@@ -9,6 +9,7 @@ Pace: 10 lessons per day (Africa/Nairobi date). The scheduled task checks every 
 | 2 Sets | done 5 Dec 2026 | none yet (gap) | YouTube watch pages could not be read this run (fetch-service rate limit on youtube.com; no Chrome), so no length could be confirmed. Wix video NX67x1d4k5Y to check next run. Syllabus rows read 5 Dec. |
 | 3 Powers and Roots | done 5 Dec 2026 | none yet (gap) | YouTube rate-limited for the fetch service this run; Wix article has no video (only Khan Academy page link). Find videos next run. |
 | 4 Fractions, Decimals and Percentages | done 5 Dec 2026 | none yet (gap) | Saved Wix article has a video placeholder but no captured link; YouTube rate-limited this run. Recurring-decimal dots drawn with an inline-block span (combining dots render badly). |
+| 5 Ordering | done 5 Dec 2026 | none yet (gap) | Saved Wix article: video placeholder, no captured link; YouTube rate-limited this run. Corrected the article's Example 1 answer (ascending is -5, -2, 0, 3, 7). |
 
 ## Quizzes
 | Topic | Status |
