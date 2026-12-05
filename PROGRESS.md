@@ -6,6 +6,7 @@ Pace: 10 lessons per day (Africa/Nairobi date). The scheduled task checks every 
 | Lesson | Status | Videos | Notes |
 |---|---|---|---|
 | 1 Types of Number | done 5 Dec 2026 (pilot, not counted in the daily 10) | 3 checked | Wix video 4sGdVSdckbk is 12:08, replaced |
+| 2 Sets | done 5 Dec 2026 | none yet (gap) | YouTube watch pages could not be read this run (fetch-service rate limit on youtube.com; no Chrome), so no length could be confirmed. Wix video NX67x1d4k5Y to check next run. Syllabus rows read 5 Dec. |
 
 ## Quizzes
 | Topic | Status |
