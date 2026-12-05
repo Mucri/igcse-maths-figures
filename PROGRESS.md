@@ -12,6 +12,7 @@ Pace: 10 lessons per day (Africa/Nairobi date). The scheduled task checks every 
 | 5 Ordering | done 5 Dec 2026 | none yet (gap) | Saved Wix article: video placeholder, no captured link; YouTube rate-limited this run. Corrected the article's Example 1 answer (ascending is -5, -2, 0, 3, 7). |
 | 6 The Four Operations | done 5 Dec 2026 | none yet (gap) | No video in saved article; YouTube unreachable via fetch this run. Corrected two article slips: 3 x -2 x -5 x 4 x -10 = -1200 (article says -480); its WE8(c) target value was inconsistent, so not used. |
 | 7 Indices I | done 5 Dec 2026 | none yet (gap) | No video in saved article; YouTube unreachable via fetch this run. figs.rich() now keeps a space after a superscript (L3 figure re-rendered). |
+| 8 Standard Form | done 5 Dec 2026 | none yet (gap) | Saved article embeds a video via filesusr.com/html/2b2e4b_d767b483cae16e027c4ea8ac7906fbf4.html; that page needs a permission no one could answer in this unattended run, and YouTube is unreachable via fetch. Check next run. |
 
 ## Quizzes
 | Topic | Status |
