@@ -1,11 +1,11 @@
 # Progress: IGCSE 0580 Canvas build (70 lessons, 9 quizzes, 1 cartridge)
 
-Pace: 10 lessons per daily run. Source for content: private repo `Mucri/igcse-maths-wix` (saved Wix articles), the 0580 2025-2027 syllabus, Rayner et al. 5th ed.
+Pace: 10 lessons per day (Africa/Nairobi date). The scheduled task checks every 3 hours and resumes until that day's 10 are done, so a run cut off by a usage limit is picked up by the next check. Dates in the Status column are Nairobi dates. Source for content: private repo `Mucri/igcse-maths-wix` (saved Wix articles), the 0580 2025-2027 syllabus, Rayner et al. 5th ed.
 
 ## Lessons
 | Lesson | Status | Videos | Notes |
 |---|---|---|---|
-| 1 Types of Number | done 5 Dec 2026 (pilot) | 3 checked | Wix video 4sGdVSdckbk is 12:08, replaced |
+| 1 Types of Number | done 5 Dec 2026 (pilot, not counted in the daily 10) | 3 checked | Wix video 4sGdVSdckbk is 12:08, replaced |
 
 ## Quizzes
 | Topic | Status |
