@@ -138,9 +138,8 @@ prac = practice([
      p("(c) Find the smallest positive integer m such that 540m is a cube number."),
      "(a) 540 = 2<sup>2</sup> × 3<sup>3</sup> × 5 &nbsp;(b) k = 15 (540 × 15 = 8100 = 90<sup>2</sup>) &nbsp;(c) m = 50 (540 × 50 = 27 000 = 30<sup>3</sup>)")])
 
-book = bookrefs([dict(section="Chapter 1 Number: types of number, factors, multiples and prime numbers", pages="2&ndash;6 (as listed in the course&rsquo;s Wix lesson C1.1)")])
-res = resources(book, "C1.1 / E1.1", "12 and 32", extra_links=[
-    ("Save My Exams: Types of Number (IGCSE 0580 Extended)", "https://www.savemyexams.com/igcse/maths_extended/cie/23/revision-notes/1-number/1-1-number-toolkit/1-1-1-types-of-number/", "revision notes")])
+book = bookrefs([dict(section="Chapter 1 <em>Number</em>: types of number, factors, multiples, prime numbers, HCF and LCM", pages="2&ndash;6")])
+res = resources(book, "C1.1 / E1.1", "12 (Core) and 32 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),
          coming_next("Lesson 2: Sets",

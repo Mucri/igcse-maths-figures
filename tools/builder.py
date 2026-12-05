@@ -36,190 +36,200 @@ def asc(s):
     return "".join(out)
 
 # ---------------------------------------------------------------- components
+# House style copied from the AS Maths 9709 Lesson 11 reference page (5 Dec 2026):
+# sections sit directly on the page background; only the objectives, worked examples,
+# figures, videos, practice questions and resources are framed.
+H2 = "color:%s;font-size:22px;border-bottom:2px solid #E2E8F0;padding-bottom:6px;margin:32px 0 14px 0;" % NAVY
+
 def wrapper(inner):
-    return ('<div style="font-family:\'Segoe UI\',Tahoma,Geneva,Verdana,sans-serif;'
-            'background:%s;color:%s;max-width:900px;margin:0 auto;line-height:1.7;'
-            'font-size:16px;">\n%s\n</div>\n' % (BG, TEXT, inner))
+    return ('<div style="font-family:\'Segoe UI\',Tahoma,Geneva,Verdana,sans-serif;background:%s;color:%s;'
+            'line-height:1.7;font-size:16px;max-width:900px;margin:0 auto;padding:16px;box-sizing:border-box;">\n%s\n</div>\n'
+            % (BG, TEXT, inner))
 
 def header(n, title, subtitle):
-    return ('<div style="background:%s;color:#ffffff;padding:32px 20px 26px;text-align:center;">'
-            '<h1 style="font-family:Georgia,\'Times New Roman\',serif;color:#ffffff;font-size:30px;'
-            'line-height:1.3;margin:0 0 8px 0;">Lesson %d: %s</h1>'
-            '<p style="margin:0;font-size:17px;color:#E2E8F0;">%s</p></div>' % (NAVY, n, title, subtitle))
+    return ('<div style="background:%s;border-radius:8px;padding:32px 24px;text-align:center;">'
+            '<h1 style="font-family:Georgia,\'Times New Roman\',serif;color:#FFFFFF;font-size:30px;line-height:1.3;margin:0;">Lesson %d: %s</h1>'
+            '<p style="color:#E2E8F0;font-size:17px;margin:10px 0 0 0;">%s</p></div>' % (NAVY, n, title, subtitle))
 
 def body_open():
-    return '<div style="padding:22px 16px 10px;">'
+    return ''
 
 def body_close():
-    return '</div>'
-
-CARD = "background:#ffffff;border-radius:8px;padding:22px 20px;margin:0 0 24px 0;box-shadow:0 2px 8px rgba(0,0,0,0.06);"
+    return ''
 
 def card(inner, extra=""):
-    return '<div style="%s%s">%s</div>' % (CARD, extra, inner)
+    """A plain section (no frame), as in the reference lesson."""
+    return '<div style="margin:0;%s">%s</div>' % (extra, inner)
 
 def h2(text):
-    return ('<h2 style="font-family:Georgia,\'Times New Roman\',serif;color:%s;font-size:24px;'
-            'border-bottom:2px solid #E2E8F0;padding-bottom:6px;margin:0 0 14px 0;">%s</h2>' % (NAVY, text))
+    return '<h2 style="%s">%s</h2>' % (H2, text)
 
 def h3(text):
-    return ('<h3 style="font-family:Georgia,\'Times New Roman\',serif;color:%s;font-size:19px;'
-            'margin:20px 0 8px 0;">%s</h3>' % (NAVY, text))
+    return '<h3 style="color:%s;font-size:18px;margin:22px 0 10px 0;">%s</h3>' % (NAVY, text)
 
 def p(text, extra=""):
-    return '<p style="margin:0 0 12px 0;%s">%s</p>' % (extra, text)
+    return '<p style="margin:0 0 14px 0;%s">%s</p>' % (extra, text)
 
 def ul(items):
-    return ('<ul style="margin:0 0 12px 0;padding-left:22px;">' +
+    return ('<ul style="margin:0 0 14px 0;padding-left:22px;">' +
             "".join('<li style="margin-bottom:6px;">%s</li>' % i for i in items) + '</ul>')
 
 def objectives(sections, prior):
-    """sections: list of dict(code e.g. "1.1", name, core=[(bullet, note)], ext=[(bullet, note)], page, extra_note)
-    Core rows are labelled C, Extended-only additions are labelled E (the Extended tier contains all Core content)."""
-    out = [h2("Learning Objectives")]
+    """sections: list of dict(code, name, core=[(bullet, note)], ext=[(bullet, note)], page, extra_note).
+    Core rows are tagged C, Extended-only rows E (the Extended tier contains all Core content)."""
+    out = ['<h2 style="color:%s;font-size:20px;margin:0 0 6px 0;">Learning Objectives</h2>' % NAVY]
     for s in sections:
-        out.append('<div style="background:#FCE8EA;color:%s;font-weight:700;padding:8px 12px;'
-                   'border-radius:4px 4px 0 0;">%s %s</div>' % (NAVY, s["code"], s["name"]))
         def rows(lst, tag, col):
             return "".join(
-                '<tr><td style="border:1px solid #E2E8F0;padding:8px 10px;vertical-align:top;width:8%%;text-align:center;font-weight:700;color:%s;">%s</td>'
-                '<td style="border:1px solid #E2E8F0;padding:8px 10px;vertical-align:top;width:50%%;">%s</td>'
-                '<td style="border:1px solid #E2E8F0;padding:8px 10px;vertical-align:top;">%s</td></tr>' % (col, tag, b, n)
+                '<tr><td style="vertical-align:top;padding:7px 10px;padding-left:24px;text-indent:-14px;border-top:1px solid #EDF2F7;">'
+                '&bull;&nbsp;&nbsp;<strong style="color:%s;">%s</strong>&nbsp; %s</td>'
+                '<td style="vertical-align:top;padding:7px 10px;border-top:1px solid #EDF2F7;color:#4A5568;">%s</td></tr>' % (col, tag, b, n)
                 for b, n in lst)
-        body = rows(s.get("core", []), "C", NAVY) + rows(s.get("ext", []), "E", ORANGE)
-        out.append('<table style="width:100%%;border-collapse:collapse;margin:0 0 8px 0;font-size:15px;">'
-                   '<tr><th style="border:1px solid #E2E8F0;padding:8px 6px;background:#F8FAFC;color:%s;">Tier</th>'
-                   '<th style="border:1px solid #E2E8F0;padding:8px 10px;text-align:left;background:#F8FAFC;color:%s;">Candidates should be able to:</th>'
-                   '<th style="border:1px solid #E2E8F0;padding:8px 10px;text-align:left;background:#F8FAFC;color:%s;">Notes and examples</th></tr>%s</table>'
-                   % (NAVY, NAVY, NAVY, body))
-        out.append(p('<strong style="color:%s;">C</strong> = Core and Extended candidates. &nbsp;<strong style="color:%s;">E</strong> = Extended candidates only.' % (NAVY, ORANGE), "font-size:14px;"))
-        if s.get("extra_note"):
-            out.append(p(s["extra_note"], "font-size:15px;"))
-        out.append(p("Cambridge IGCSE Mathematics 0580 syllabus for 2025, 2026 and 2027, subject content C%s / E%s, page %s." % (s["code"], s["code"], s["page"]),
-                     "color:%s;font-size:14px;" % GREY))
-    out.append('<div style="border-top:2px dashed #CBD5E0;margin:16px 0 12px 0;"></div>')
-    out.append('<h3 style="font-family:Georgia,\'Times New Roman\',serif;color:%s;font-size:19px;margin:0 0 8px 0;">Prior Knowledge</h3>' % NAVY)
+        out.append('<table style="width:100%%;border-collapse:collapse;table-layout:fixed;font-size:15px;margin:0 0 8px 0;">'
+                   '<tr><td colspan="2" style="background:#FCE8EA;color:%s;font-weight:bold;padding:8px 10px;">%s %s</td></tr>'
+                   '<tr><td style="vertical-align:top;padding:7px 10px;width:56%%;color:%s;">Candidates should be able to:</td>'
+                   '<td style="vertical-align:top;padding:7px 10px;color:%s;">Notes and examples</td></tr>%s%s</table>'
+                   % (NAVY, s["code"], s["name"], NAVY, NAVY, rows(s.get("core", []), "C", NAVY), rows(s.get("ext", []), "E", ORANGE)))
+        extra = (" " + s["extra_note"]) if s.get("extra_note") else ""
+        out.append('<p style="font-size:14px;color:%s;margin:0 0 4px 0;"><strong style="color:%s;">C</strong> Core and Extended &nbsp;&middot;&nbsp; '
+                   '<strong style="color:%s;">E</strong> Extended only.</p>' % (GREY, NAVY, ORANGE))
+        out.append('<p style="font-size:14px;color:%s;margin:0;">Cambridge IGCSE Mathematics 0580 syllabus for 2025, 2026 and 2027, subject content C%s/E%s, page %s.%s</p>'
+                   % (GREY, s["code"], s["code"], s["page"], extra))
+    out.append('<hr style="border:none;border-top:1px dashed #CBD5E0;margin:16px 0;">')
+    out.append('<p style="font-weight:bold;color:%s;margin:0 0 6px 0;">Prior Knowledge</p>' % NAVY)
     out.append(prior)
-    return card("".join(out), "border-left:5px solid %s;" % ORANGE)
+    return ('<div style="background:#FFFFFF;border-left:5px solid %s;border-radius:8px;padding:20px 24px;margin:24px 0;">%s</div>'
+            % (ORANGE, "".join(out)))
 
 def formula(text, sub=""):
-    s = ('<div style="background:#FBEBDA;border:1px solid #F0D5B4;border-radius:6px;padding:14px 16px;'
-         'margin:14px 0;text-align:center;font-weight:700;font-size:19px;color:#1A1540;">%s' % text)
+    s = ('<div style="background:#FFFFFF;border:1px solid #E2E8F0;border-left:5px solid %s;border-radius:6px;padding:14px 18px;'
+         'margin:14px 0;text-align:center;font-weight:bold;font-size:18px;color:%s;">%s' % (ORANGE, NAVY, text))
     if sub:
-        s += '<div style="font-weight:400;font-size:15px;color:#4A5568;margin-top:6px;">%s</div>' % sub
+        s += '<div style="font-weight:normal;font-size:15px;color:#4A5568;margin-top:6px;">%s</div>' % sub
     return s + '</div>'
 
 def note(title, text):
-    return ('<div style="background:#FFF4E6;border-left:5px solid %s;border-radius:6px;padding:12px 14px;margin:14px 0;">'
-            '<div style="color:%s;font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:0.5px;margin-bottom:4px;">%s</div>'
-            '<div>%s</div></div>' % (ORANGE, ORANGE, title, text))
+    return ('<div style="background:#FFF4E6;border-left:5px solid %s;border-radius:6px;padding:12px 16px;margin:14px 0;">'
+            '<p style="color:%s;font-weight:bold;text-transform:uppercase;letter-spacing:0.5px;font-size:14px;margin:0 0 4px 0;">%s</p>'
+            '<p style="margin:0;">%s</p></div>' % (ORANGE, ORANGE, title, text))
 
 def table(headers, rows, widths=None):
-    th = "".join('<th style="background:%s;color:#ffffff;padding:8px 10px;text-align:left;border:1px solid %s;">%s</th>' % (NAVY, NAVY, h) for h in headers)
+    th = "".join('<td style="padding:10px 12px;background:%s;color:#FFFFFF;font-weight:bold;">%s</td>' % (NAVY, h) for h in headers)
     trs = ""
     for k, r in enumerate(rows):
-        bg = "#F8FAFC" if k % 2 else "#ffffff"
-        trs += "<tr>" + "".join('<td style="border:1px solid #E2E8F0;padding:8px 10px;vertical-align:top;background:%s;">%s</td>' % (bg, c) for c in r) + "</tr>"
-    return '<table style="width:100%%;border-collapse:collapse;margin:12px 0 16px 0;font-size:15px;"><tr>%s</tr>%s</table>' % (th, trs)
+        last = (k == len(rows) - 1)
+        bg = "background:#F8FAFC;" if k % 2 else ""
+        bd = "" if last else "border-bottom:1px solid #E2E8F0;"
+        cells = []
+        for j, c in enumerate(r):
+            first = "font-weight:bold;color:%s;" % NAVY if j == 0 else ""
+            cells.append('<td style="padding:10px 12px;%s%svertical-align:top;%s">%s</td>' % (bd, bg, first, c))
+        trs += "<tr>" + "".join(cells) + "</tr>"
+    return ('<div style="overflow-x:auto;margin:0 0 14px 0;"><table style="width:100%%;border-collapse:collapse;background:#FFFFFF;font-size:15px;">'
+            '<tr>%s</tr>%s</table></div>' % (th, trs))
 
 def figure(folder, fname, label, caption, alt, width=640):
     url = "%s/%s/%s" % (REPO_RAW, folder, fname)
-    return ('<div style="text-align:center;margin:18px 0;">'
-            '<img src="%s" alt="%s" style="max-width:100%%;width:%dpx;height:auto;border:1px solid #E2E8F0;border-radius:6px;background:#ffffff;" />'
-            '<p style="margin:8px 0 0 0;font-size:14px;color:#4A5568;font-style:italic;"><strong>%s</strong> %s</p></div>'
-            % (url, html.escape(alt, quote=True), width, label, caption))
+    return ('<div style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:8px;padding:12px;margin:0 0 6px 0;text-align:center;">'
+            '<img src="%s" alt="%s" style="display:block;width:100%%;max-width:%dpx;height:auto;margin:0 auto;"></div>'
+            '<p style="font-size:14px;color:%s;text-align:center;margin:0 0 16px 0;"><strong>%s</strong> %s</p>'
+            % (url, html.escape(alt, quote=True), width, GREY, label, caption))
 
 def worked(n, question, steps):
-    return ('<div style="background:#ffffff;border:1px solid #E2E8F0;border-top:4px solid %s;border-radius:6px;padding:16px 16px 6px;margin:18px 0;">'
-            '<div style="display:inline-block;background:%s;color:#ffffff;font-size:13px;font-weight:700;letter-spacing:0.8px;padding:3px 10px;border-radius:4px;margin-bottom:10px;">WORKED EXAMPLE %d</div>'
-            '%s<div style="border-top:1px dashed #CBD5E0;margin:12px 0;"></div>'
-            '<div style="color:%s;font-weight:700;margin-bottom:6px;">Solution</div>%s</div>'
+    return ('<div style="background:#FFFFFF;border-top:4px solid %s;border-radius:6px;padding:18px 22px;margin:16px 0;">'
+            '<p style="margin:0 0 10px 0;"><span style="display:inline-block;background:%s;color:#FFFFFF;font-size:13px;font-weight:bold;'
+            'letter-spacing:0.8px;text-transform:uppercase;padding:3px 10px;border-radius:4px;">Worked Example %d</span></p>'
+            '%s<div style="border-top:1px dashed #CBD5E0;padding-top:10px;">'
+            '<p style="font-weight:bold;color:%s;margin:0 0 6px 0;">Solution</p>%s</div></div>'
             % (NAVY, NAVY, n, question, ORANGE, steps))
 
 def videos(vlist):
     """vlist: dict(id, title, channel, length, section, look)"""
     out = [h2("Watch and Learn")]
     for v in vlist:
-        out.append('<div style="margin:0 0 18px 0;">'
-                   '<iframe width="560" height="315" style="width:100%%;max-width:560px;height:315px;border:0;display:block;margin:0 auto;" '
-                   'src="https://www.youtube.com/embed/%s?start=0&amp;end=600" title="%s" '
-                   'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="allowfullscreen"></iframe>'
-                   '<p style="margin:8px 0 0 0;font-size:15px;"><strong>%s</strong><br />Channel: %s &middot; Length: %s &middot; Supports: %s</p>'
-                   '%s</div>' % (v["id"], html.escape(v["title"], quote=True), v["title_html"], v["channel"], v["length"], v["section"],
-                                  ('<p style="margin:4px 0 0 0;font-size:15px;color:#4A5568;">%s</p>' % v["look"]) if v.get("look") else ""))
-    return card("".join(out))
+        desc = " ".join(x for x in [v.get("look", ""), "Use it with Section %s." % v["section"]] if x)
+        out.append('<div style="background:#FFFFFF;border-radius:8px;padding:16px;margin:0 0 16px 0;">'
+                   '<iframe width="100%%" height="360" src="https://www.youtube.com/embed/%s?start=0&amp;end=600" title="%s" '
+                   'style="border:0;border-radius:6px;max-width:100%%;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>'
+                   '<p style="font-size:15px;margin:10px 0 0 0;"><strong style="color:%s;">%s</strong><br>'
+                   '<span style="color:%s;">%s &middot; %s. %s</span></p></div>'
+                   % (v["id"], html.escape(v["title"], quote=True), NAVY, v["title_html"], GREY, v["channel"], v["length"], desc))
+    return "".join(out)
 
 def misconceptions(pairs):
-    out = [h2("Common Misconceptions")]
-    for wrong, right in pairs:
-        out.append('<div style="background:#FDECEA;border-left:4px solid %s;color:%s;border-radius:6px;padding:10px 12px;margin:12px 0 6px 0;">&#10060; %s</div>' % (RED, RED, wrong))
-        out.append('<div style="background:#EAF7EF;border-left:4px solid %s;color:#22543D;border-radius:6px;padding:10px 12px;margin:0 0 14px 0;">&#10004; %s</div>' % (GREEN, right))
-    return card("".join(out))
+    out = [h2("Misconceptions")]
+    for k, (wrong, right) in enumerate(pairs):
+        out.append('<div style="background:#FDECEA;color:%s;border-left:4px solid %s;border-radius:6px;padding:10px 14px;margin:0 0 8px 0;">&#10060; %s</div>' % (RED, RED, wrong))
+        out.append('<div style="background:#EAF7EF;color:%s;border-left:4px solid %s;border-radius:6px;padding:10px 14px;margin:0 0 %dpx 0;">&#10004; %s</div>'
+                   % (GREEN, GREEN, 20 if k < len(pairs) - 1 else 14, right))
+    return "".join(out)
 
 def applications(items):
     assert len(items) == 4
     def cell(t, d):
-        return ('<td style="width:50%%;vertical-align:top;padding:6px;">'
-                '<div style="background:#F8FAFC;border:1px solid #E2E8F0;border-radius:6px;padding:12px;">'
-                '<div style="color:%s;font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:0.5px;margin-bottom:6px;">%s</div>'
-                '<div style="font-size:15px;">%s</div></div></td>' % (ORANGE, t, d))
-    rows = "<tr>%s%s</tr><tr>%s%s</tr>" % (cell(*items[0]), cell(*items[1]), cell(*items[2]), cell(*items[3]))
-    return card(h2("Real-World Applications") + '<table style="width:100%%;border-collapse:collapse;">%s</table>' % rows)
+        return ('<td style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:6px;padding:14px;vertical-align:top;">'
+                '<p style="color:%s;font-weight:bold;text-transform:uppercase;letter-spacing:0.5px;font-size:14px;margin:0 0 6px 0;">%s</p>'
+                '<p style="margin:0;font-size:15px;">%s</p></td>' % (ORANGE, t, d))
+    return (h2("Real-World Applications") +
+            '<table style="width:100%%;border-collapse:separate;border-spacing:8px;table-layout:fixed;margin:0 0 4px 0;">'
+            '<tr>%s%s</tr><tr>%s%s</tr></table>' % (cell(*items[0]), cell(*items[1]), cell(*items[2]), cell(*items[3])))
 
 def summary(items):
-    return card(h2("Summary") + ul(items))
+    return h2("Summary") + ul(items)
 
 def key_terms(topic, rows):
-    return card(h2("Key Terms for Topic %s" % topic) + table(["Term", "Meaning"], rows))
+    return h2("Key Terms for Topic %s" % topic) + table(["Term", "Meaning"], rows)
 
 def practice(qs):
     """qs: list of (question_html, answer_html)"""
     assert len(qs) == 5
     out = [h2("Practice Questions"),
-           p("<em>Try each question fully on paper before you open its answer.</em>", "color:%s;" % GREY)]
+           '<p style="font-size:14px;color:#4A5568;margin:0 0 12px 0;">Attempt each question fully before you open its answer. '
+           'If your answer differs, go back to the matching worked example and find where your working changed.</p>']
     for k, (q, a) in enumerate(qs, 1):
-        out.append('<div style="background:#F8FAFC;border:1px solid #E2E8F0;border-radius:6px;padding:14px 14px 10px;margin:0 0 14px 0;">'
-                   '<h3 style="font-family:Georgia,\'Times New Roman\',serif;color:%s;font-size:18px;margin:0 0 6px 0;">Question %d</h3>%s'
-                   '<details style="margin-top:6px;"><summary style="display:inline-block;background:%s;color:#ffffff;font-weight:700;padding:6px 14px;border-radius:20px;cursor:pointer;">See the answer</summary>'
-                   '<div style="background:#EAF7EF;border-radius:6px;padding:10px 12px;margin-top:8px;">%s</div></details></div>'
-                   % (NAVY, k, q, GREEN, a))
-    return card("".join(out))
+        out.append('<div style="background:#FFFFFF;border:1px solid #E2E8F0;border-radius:6px;padding:14px 18px;margin:0 0 12px 0;">'
+                   '<p style="font-weight:bold;color:%s;margin:0 0 6px 0;">Question %d</p>%s'
+                   '<details style="margin:10px 0 0 0;"><summary style="display:inline-block;cursor:pointer;background:%s;color:#FFFFFF;'
+                   'font-size:14px;font-weight:bold;padding:5px 14px;border-radius:4px;">See the answer</summary>'
+                   '<div style="background:#EAF7EF;border-left:4px solid %s;border-radius:4px;padding:8px 12px;margin:8px 0 0 0;color:%s;">%s</div>'
+                   '</details></div>' % (NAVY, k, q, GREEN, GREEN, TEXT, a))
+    return "".join(out)
+
+TEXTBOOK = ("Rayner, D., Bettison, I. and Taylor, M. (2018). <em>Complete Mathematics for Cambridge IGCSE Extended</em> "
+            "(5th edition). Oxford University Press.")
 
 def resources(book_html, syl_codes, syl_page, extra_links=()):
-    """extra_links: list of (title, url, note) e.g. Save My Exams notes from the Wix article."""
+    """book_html: the textbook sections and pages for this lesson (from bookrefs()). Cite the textbook and syllabus only."""
+    box = '<div style="background:#F8FAFC;border-left:5px solid %s;border-radius:6px;padding:14px 18px;margin:0 0 12px 0;"><p style="margin:0;">%s</p></div>'
     out = [h2("Additional Resources"),
-           '<h3 style="font-family:Georgia,\'Times New Roman\',serif;color:%s;font-size:18px;margin:6px 0 6px 0;">Textbook</h3>' % NAVY,
-           p("Rayner, D., Bettison, I. and Taylor, M. (2018). <em>Complete Mathematics for Cambridge IGCSE Extended</em> (5th edition). Oxford University Press."),
-           book_html,
-           '<h3 style="font-family:Georgia,\'Times New Roman\',serif;color:%s;font-size:18px;margin:14px 0 6px 0;">Syllabus</h3>' % NAVY,
-           p('<a href="%s" target="_blank" style="color:#1565C0;font-weight:600;">Cambridge IGCSE Mathematics 0580 syllabus for 2025, 2026 and 2027</a>, subject content %s, page %s. The Extended formula list is on page 61.' % (SYLLABUS_URL, syl_codes, syl_page))]
-    if extra_links:
-        out.append('<h3 style="font-family:Georgia,\'Times New Roman\',serif;color:%s;font-size:18px;margin:14px 0 6px 0;">Further Reading</h3>' % NAVY)
-        out.append(ul(['<a href="%s" target="_blank" style="color:#1565C0;font-weight:600;">%s</a>%s' % (u, t, (" &ndash; " + n) if n else "") for t, u, n in extra_links]))
-    return card("".join(out))
+           box % (ORANGE, '<strong style="color:%s;">Textbook</strong><br>%s<br>%s' % (NAVY, TEXTBOOK, book_html)),
+           box % (ORANGE, '<strong style="color:%s;">Syllabus</strong><br><a href="%s" style="color:#3182CE;font-weight:600;" target="_blank" rel="noopener">'
+                  'Cambridge IGCSE Mathematics 0580 syllabus for 2025, 2026 and 2027</a><br>Subject content %s, page %s. The Extended formula list is on page 61.'
+                  % (NAVY, SYLLABUS_URL, syl_codes, syl_page))]
+    return "".join(out)
 
 def end_badge(n):
-    return ('<div style="text-align:center;margin:10px 0 18px 0;"><span style="display:inline-block;background:%s;color:#ffffff;'
-            'font-weight:700;padding:8px 20px;border-radius:24px;">&#10004; End of Lesson %d</span></div>' % (GREEN, n))
+    return ('<p style="text-align:center;margin:28px 0;"><span style="display:inline-block;background:%s;color:#FFFFFF;font-weight:bold;'
+            'letter-spacing:0.5px;text-transform:uppercase;font-size:14px;padding:9px 24px;border-radius:30px;">&#10004; End of Lesson %d</span></p>' % (GREEN, n))
 
 def coming_next(title, sentence):
-    return ('<div style="background:%s;color:#ffffff;border-radius:8px;padding:20px 20px;margin:0 0 24px 0;">'
-            '<div style="color:%s;font-weight:700;letter-spacing:1.5px;font-size:13px;">COMING NEXT</div>'
-            '<div style="font-family:Georgia,\'Times New Roman\',serif;font-size:21px;margin:6px 0 4px 0;">%s</div>'
-            '<p style="margin:0;color:#E2E8F0;">%s</p></div>' % (NAVY, ORANGE, title, sentence))
+    return ('<div style="background:%s;border-radius:8px;padding:20px 24px;margin:0 0 16px 0;">'
+            '<p style="color:%s;font-size:13px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;margin:0 0 6px 0;">Coming Next</p>'
+            '<p style="color:#FFFFFF;font-family:Georgia,\'Times New Roman\',serif;font-size:20px;margin:0 0 6px 0;">%s</p>'
+            '<p style="color:#E2E8F0;margin:0;">%s</p></div>' % (NAVY, ORANGE, title, sentence))
 
 def footer():
-    return ('<div style="background:%s;color:#ECF0F1;text-align:center;padding:18px 12px;font-size:14px;">'
-            'Empiras Global Academy &middot; Cambridge IGCSE Mathematics (0580)</div>' % NAVY)
+    return ('<p style="background:%s;color:#E2E8F0;text-align:center;font-size:13px;border-radius:8px;padding:14px;margin:16px 0 0 0;">'
+            'Empiras Global Academy &middot; Cambridge IGCSE Mathematics (0580)</p>' % NAVY)
 
 def lesson(n, title, subtitle, parts):
-    inner = header(n, title, subtitle) + "\n" + body_open() + "\n".join(parts) + body_close() + "\n" + footer()
+    inner = header(n, title, subtitle) + "\n" + "\n".join(parts) + "\n" + footer()
     return asc(wrapper(inner))
 
 # ---------------------------------------------------------------- checks
 FORBIDDEN = [r"<style", r"\sclass=", r"<script", r"<svg", r"display\s*:\s*(grid|flex)", r"grid-template",
              r"data:image", r"min-width", r"<blockquote", r"Did You Know", r"Think About It", r"Exam Tip",
-             r"Beyond This Lesson", r"<ol\s+start"]
+             r"Beyond This Lesson", r"<ol\s+start", r"wix", r"savemyexams"]
 
 def check(htmltext, expect_key_terms=False):
     errs = []
@@ -243,7 +253,7 @@ def check(htmltext, expect_key_terms=False):
     pr = P(); pr.feed(htmltext)
     if pr.bad or pr.stack:
         errs.append("unbalanced tags: %s / open %s" % (pr.bad[:3], pr.stack[-3:]))
-    nq = len(re.findall(r">Question \d</h3>", htmltext))
+    nq = len(re.findall(r">Question \d</p>", htmltext))
     na = htmltext.count(">See the answer</summary>")
     if nq != 5 or na != 5:
         errs.append("questions %d answers %d" % (nq, na))
@@ -260,11 +270,11 @@ def check(htmltext, expect_key_terms=False):
     return errs
 
 def bookrefs(items):
-    """items: list of dict(section, pages, examples, keypoints, exercise) -> stacked blocks (phone friendly)."""
+    """items: list of dict(section, pages, examples, exercise) -> lines for the Textbook resources box."""
     out = []
     for it in items:
-        rows = [("Pages", it["pages"]), ("Worked examples", it.get("examples", "")), ("Key Points", it.get("keypoints", "")), ("Exercise", it.get("exercise", ""))]
-        body = "".join('<div style="margin:2px 0;"><strong>%s:</strong> %s</div>' % (k, v) for k, v in rows if v)
-        out.append('<div style="background:#F8FAFC;border-left:4px solid %s;border-radius:4px;padding:10px 12px;margin:0 0 10px 0;">'
-                   '<div style="font-weight:700;color:%s;margin-bottom:4px;">%s</div>%s</div>' % (ORANGE, NAVY, it["section"], body))
-    return "".join(out)
+        bits = ["%s, pages %s" % (it["section"], it["pages"])]
+        if it.get("examples"): bits.append(it["examples"])
+        if it.get("exercise"): bits.append("Extra practice: <strong>%s</strong>" % it["exercise"])
+        out.append(". ".join(bits) + ".")
+    return "<br>".join(out)
