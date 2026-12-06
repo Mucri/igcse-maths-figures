@@ -31,6 +31,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 24 Sequences | done 6 Dec 2026 | pending (backlog) | C2.7/E2.7 (p 18, 39). Article's textbook pg 198-202 is Linear programming; cited Section 1.2 pp 11-13. |
 | 25 Proportion | done 6 Dec 2026 | pending (backlog) | E2.8 only (p 40). Article's textbook pg 21-28 is Section 1.5; cited Section 5.3 Variation. Article's cube-root formula written clearly as y = k∛x. |
 | 26 Graphs in Practical Situations | done 6 Dec 2026 | pending (backlog) | C2.9/E2.9 (p 18, 40). Textbook Sections 7.5, 7.7, 7.8 (article gave only 254-255). |
+| 27 Graphs of Functions | done 6 Dec 2026 | pending (backlog) | C2.10/E2.10 (p 19, 40). Corrected article: reciprocal is y = a/x (not x/a); missing table values filled (y = 13 at x = 8 for y = 2x - 3; y = 6 at x = 2 for y = x² + 2x - 2); figure label y = 2x + 3 fixed to y = 2x - 3. Article's textbook pg 305-309 wrong; cited 7.4 and 7.6. |
 
 ## Quizzes
 | Topic | Status |
