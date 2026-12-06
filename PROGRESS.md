@@ -65,6 +65,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 58 Vectors in Two Dimensions | done 6 Dec 2026 | pending (backlog) | E7.2 only (p 53). Textbook 8.3 pp 289-294 and 8.4 pp 295-298. Article lists '(x, y)' as a 'component form' of a vector; Cambridge uses column vectors and (x, y) is a point, so the lesson uses column vectors only. Videos pending: Chrome disconnected, to be added by this thread. |
 | 59 Magnitude of a Vector | done 6 Dec 2026 | pending (backlog) | E7.3 only (p 53). Textbook 8.4 pp 295-300, Exercise 9. Also fixed prior-lesson numbers in L57 and L58. Article fine (its formula lost the square root when saved). Videos pending: Chrome disconnected, to be added by this thread. |
 | 60 Vector Geometry | done 6 Dec 2026 | pending (backlog) | E7.4 only (p 53). Key Terms for Topic 7. Textbook 8.5 pp 301-304. Article uses i, j unit-vector notation, which is not in the 0580 syllabus (column vectors only), and gives a direction as '30° north of east', which is not syllabus style; lesson uses column vectors and letter vectors. Videos pending: Chrome disconnected, to be added by this thread. |
+| 61 Introduction to Probability | done 6 Dec 2026 | pending (backlog) | C8.1 p 29, E8.1 p 54. Textbook 10.1 pp 366-369 and 10.5 pp 378-380. Article: no errors found (it omits the P(A) notation that Extended needs; added). Videos pending: Chrome disconnected, to be added by this thread. |
 
 ## Quizzes
 | Topic | Status |
