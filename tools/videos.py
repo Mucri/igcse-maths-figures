@@ -438,4 +438,13 @@ V = {
      dict(id='2usVyTSYDyw', title='Solving simple trig equations', channel='Brandon Grasley', length='6:27',
           section='3. Solving sin x = k and cos x = k', look=''),
  ],
+ # L55 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 55: [
+     dict(id='An_kU2n_3RY', title='Sine Rule missing sides - Corbettmaths', channel='corbettmaths', length='2:48',
+          section='1. The Sine Rule', look=''),
+     dict(id='3H3u92WJAjw', title='Cosine rule - Corbettmaths', channel='corbettmaths', length='5:07',
+          section='2. The Cosine Rule', look=''),
+     dict(id='S1oDtGHC2iA', title='Ambiguous Case Law of Sines', channel="Mario's Math Tutoring", length='5:12',
+          section='4. The Ambiguous Case', look=''),
+ ],
 }
