@@ -255,4 +255,13 @@ V = {
      dict(id='T0g6M0YlXvk', title='GCSE Maths - How to Find the Gradient Using the Coordinates of Two Points', channel='Cognito', length='4:50',
           section='3. Gradient from Two Points (Extended)', look=''),
  ],
+ # L34 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 34: [
+     dict(id='q8Qm0Xbqre4', title='Distance between two coordinates - Corbettmaths', channel='corbettmaths', length='5:07',
+          section='1. The Length of a Line Segment', look=''),
+     dict(id='MpJUxVl_Egw', title='GCSE Maths - How to Find the Midpoint of a Line', channel='Cognito', length='4:39',
+          section='3. The Midpoint of a Line Segment', look=''),
+     dict(id='OXas5RjLLYk', title='Given the midpoint and coordinates of point A, to find the coordinates of point B', channel='Jacob Sichamba Online Math', length='2:45',
+          section='4. Problems Using Length and Midpoint', look=''),
+ ],
 }
