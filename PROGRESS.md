@@ -42,13 +42,14 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 35 Equations of Linear Graphs | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C3.5/E3.5 (p 20, 43); Extended adds ax + by = c (5x + 4y = 8). Article's textbook pg 255-259 is Section 7.6; cited 7.3. Article's practice (2, 5), (4, 11) and y = -3x + 7 used; its parallel-line item moved to Lesson 36. |
 | 36 Parallel Lines | done 6 Dec 2026 | 2 checked 6 Dec (Chrome) | C3.6/E3.6 (p 20, 44), same wording. Article's parallel-line practice (parallel to y = 2x - 1 through (3, 5)) gives the same line, since (3, 5) is on it; lesson uses (3, 8) and explains. Textbook Section 7.3 cited. |
 | 37 Perpendicular Lines | done 6 Dec 2026 | 2 checked 6 Dec (Chrome) | E3.7 only (p 44). Key Terms for Topic 3. Corrected article: perpendicular bisector of (-3, 8), (9, -2) is y = 6/5 x - 3/5 (6x - 5y = 3), not y = 6/5 x - 9/5. Textbook Sections 7.3 and 4.1 cited by page. |
+| 38 Geometrical Terms | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.1/E4.1 (p 21-22, 45-46); E adds plane, perpendicular bisector, hemisphere, frustum, major/minor arc. Corrected article: clock hands at 3:00 make a right angle (not acute); at 8:00 the angle is 120 (obtuse) or 240 (reflex). Textbook 4.1 and 4.8. |
 
 ## Quizzes
 | Topic | Status |
 |---|---|
 | 1 Number | done 6 Dec 2026: tools/quizzes/igcse-quiz01-number-source.md, 15 questions (8 MC, 7 numerical), answers checked in Python, converts with text2qti. 17 lessons in 15 questions, so L1+L2 and L3+L14 share questions. |
 | 2 Algebra and Graphs | done 6 Dec 2026: tools/quizzes/igcse-quiz02-algebra-and-graphs-source.md, 15 questions (9 MC, 6 numerical), checked in Python, converts. L19 and L22 have two questions each. |
-| 3 Coordinate Geometry | done 6 Dec 2026: tools/quizzes/igcse-quiz03-coordinate-geometry-source.md, 15 questions (8 MC, 7 numerical), answers checked in Python, converts with text2qti. Every lesson 31-37 has 2 questions (L33 and L35 have 3; L36 has 1). |
+| 3 Coordinate Geometry | done 6 Dec 2026: tools/quizzes/igcse-quiz03-coordinate-geometry-source.md, 15 questions (8 MC, 7 numerical), answers checked in Python, converts with text2qti. Lessons 31-33 and 37 have 2 questions each, L34 and L35 have 3, L36 has 1. |
 
 ## Video check backlog
 Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: videos for Lessons 2-11 checked (all 10:00 or shorter, embeddable) and added to tools/videos.py; lessons re-rendered. From 6 Dec 2026 (Mush): always check YouTube for every lesson before it is pushed, using Chrome. If YouTube is unreachable, leave the gap here and it will be cleared the same way.

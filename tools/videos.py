@@ -287,4 +287,13 @@ V = {
      dict(id='PrwhdgnLK5k', title='Perpendicular graphs - Corbettmaths', channel='corbettmaths', length='8:03',
           section='2. The Equation of a Perpendicular Line', look=''),
  ],
+ # L38 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 38: [
+     dict(id='mlG56WCfobI', title='GCSE Maths - Types of Quadrilateral', channel='Cognito', length='6:00',
+          section='2. Triangles and Quadrilaterals', look=''),
+     dict(id='lEijwy3lrZ8', title='GCSE Maths - The Eight 3D Shapes You Need to Know - Vertices, Edges and Faces', channel='Cognito', length='3:29',
+          section='3. Polygons, Solids and Nets', look=''),
+     dict(id='FcOU6DF876M', title='Parts of the Circle - Corbettmaths', channel='corbettmaths', length='2:49',
+          section='4. The Vocabulary of a Circle', look=''),
+ ],
 }
