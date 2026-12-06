@@ -21,21 +21,21 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 14 Using a Calculator | done 5 Dec 2026 | 1 checked 5 Dec (Chrome) | Syllabus rows from the project PDF (p 16, 35). Corrected the article's keying example: (23.45 + 16.78) ÷ (5.67 − 2.34) needs brackets round the numerator (12.08, not 28.49). |
 | 15 Time and Money | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | Merged C1.15 + C1.16 (syllabus p 16, 36). Neither saved article has a video. Timetable times use non-breaking spaces so they do not wrap at 375 px. |
 | 16 Exponential Growth and Decay | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | E1.17 only (syllabus p 36). The saved article is short; lesson built from its text (linear vs exponential table, paper folding, car depreciation, bubbles) plus syllabus. Paper-folding numbers checked (14 folds > 1 m, 42 folds > Earth-Moon distance, from 0.1 mm). |
-| 17 Surds | done 6 Dec 2026 | pending (backlog) | E1.18 only (syllabus p 36). Key Terms for Topic 1. Textbook Section 1.2 pp 9-10 cited by page only. Saved article video placeholder with no captured link. |
-| 18 Introduction to Algebra | done 6 Dec 2026 | pending (backlog) | C2.1/E2.1 (p 17, 37). Textbook Sections 2.3 and 2.2 (article's pg 55 not used). |
-| 19 Algebraic Manipulation | done 6 Dec 2026 | pending (backlog) | C2.2/E2.2 (p 17, 37). Article's textbook pg 9-10 was a copy slip (used Sections 2.4, 2.9, 2.10). Corrected several article 'factorise' answers that were not fully factorised, e.g. 5a² - 20a + 15 = 5(a - 1)(a - 3). |
-| 20 Algebraic Fractions | done 6 Dec 2026 | pending (backlog) | E2.3 only (p 37). Corrected article: 1/(x - 2) + (x + 1)/(x - 3) = (x² - 5)/((x - 2)(x - 3)) (article had x² - 4 and a wrong simplification); syllabus 3a/4 × 9a/10 = 27a²/40 and ÷ = 5/6 (article misread as powers); garbled practice item rewritten as 2x/3 - 3(x - 5)/2. |
-| 21 Indices II | done 6 Dec 2026 | pending (backlog) | C2.4/E2.4 (p 17, 38). Textbook Section 5.4. Saved article has a video placeholder, no captured link. |
-| 22 Equations | done 6 Dec 2026 | pending (backlog) | C2.5/E2.5 (p 17, 38). Long lesson (12 worked examples) covering all of C/E2.5. Textbook Sections 2.5-2.8, 2.10-2.12, 5.2. |
-| 23 Inequalities | done 6 Dec 2026 | pending (backlog) | C2.6/E2.6 (p 18, 39). Corrected article answer key: -5 < m <= 3 needs a closed circle at 3. Saved article video placeholder, no link. |
-| 24 Sequences | done 6 Dec 2026 | pending (backlog) | C2.7/E2.7 (p 18, 39). Article's textbook pg 198-202 is Linear programming; cited Section 1.2 pp 11-13. |
-| 25 Proportion | done 6 Dec 2026 | pending (backlog) | E2.8 only (p 40). Article's textbook pg 21-28 is Section 1.5; cited Section 5.3 Variation. Article's cube-root formula written clearly as y = k∛x. |
-| 26 Graphs in Practical Situations | done 6 Dec 2026 | pending (backlog) | C2.9/E2.9 (p 18, 40). Textbook Sections 7.5, 7.7, 7.8 (article gave only 254-255). |
-| 27 Graphs of Functions | done 6 Dec 2026 | pending (backlog) | C2.10/E2.10 (p 19, 40). Corrected article: reciprocal is y = a/x (not x/a); missing table values filled (y = 13 at x = 8 for y = 2x - 3; y = 6 at x = 2 for y = x² + 2x - 2); figure label y = 2x + 3 fixed to y = 2x - 3. Article's textbook pg 305-309 wrong; cited 7.4 and 7.6. |
-| 28 Sketching Curves | done 6 Dec 2026 | pending (backlog) | C2.11/E2.11 (p 19, 41). Turning points by completing the square (syllabus) instead of the article's x = -b/2a. Article's textbook pg 239-240 wrong; cited 7.3, 7.4, 2.10 by page. |
-| 29 Differentiation | done 6 Dec 2026 | pending (backlog) | E2.12 only (p 41). Article mentions points of inflection; left out (syllabus: not expected). Article says 'watch this video' but no link was captured. |
-| 30 Functions | done 6 Dec 2026 | pending (backlog) | E2.13 only (p 42). Key Terms for Topic 2. Syllabus example fg(x) for f(x) = 3/(x + 2), g(x) = (3x + 5)² used. |
-| 31 Coordinates | done 6 Dec 2026 | pending (backlog) | C3.1/E3.1 (p 20, 43). Article's textbook pg 246-253 is Section 7.4; cited Section 7.1 pp 239-240 by page. Distance between points only previewed (Lesson 34). |
+| 17 Surds | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E1.18 only (syllabus p 36). Key Terms for Topic 1. Textbook Section 1.2 pp 9-10 cited by page only. Saved article video placeholder with no captured link. |
+| 18 Introduction to Algebra | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C2.1/E2.1 (p 17, 37). Textbook Sections 2.3 and 2.2 (article's pg 55 not used). |
+| 19 Algebraic Manipulation | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C2.2/E2.2 (p 17, 37). Article's textbook pg 9-10 was a copy slip (used Sections 2.4, 2.9, 2.10). Corrected several article 'factorise' answers that were not fully factorised, e.g. 5a² - 20a + 15 = 5(a - 1)(a - 3). |
+| 20 Algebraic Fractions | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E2.3 only (p 37). Corrected article: 1/(x - 2) + (x + 1)/(x - 3) = (x² - 5)/((x - 2)(x - 3)) (article had x² - 4 and a wrong simplification); syllabus 3a/4 × 9a/10 = 27a²/40 and ÷ = 5/6 (article misread as powers); garbled practice item rewritten as 2x/3 - 3(x - 5)/2. |
+| 21 Indices II | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C2.4/E2.4 (p 17, 38). Textbook Section 5.4. Saved article has a video placeholder, no captured link. |
+| 22 Equations | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C2.5/E2.5 (p 17, 38). Long lesson (12 worked examples) covering all of C/E2.5. Textbook Sections 2.5-2.8, 2.10-2.12, 5.2. |
+| 23 Inequalities | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C2.6/E2.6 (p 18, 39). Corrected article answer key: -5 < m <= 3 needs a closed circle at 3. Saved article video placeholder, no link. |
+| 24 Sequences | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C2.7/E2.7 (p 18, 39). Article's textbook pg 198-202 is Linear programming; cited Section 1.2 pp 11-13. |
+| 25 Proportion | done 6 Dec 2026 | 2 checked 6 Dec (Chrome) | E2.8 only (p 40). Article's textbook pg 21-28 is Section 1.5; cited Section 5.3 Variation. Article's cube-root formula written clearly as y = k∛x. |
+| 26 Graphs in Practical Situations | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C2.9/E2.9 (p 18, 40). Textbook Sections 7.5, 7.7, 7.8 (article gave only 254-255). |
+| 27 Graphs of Functions | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C2.10/E2.10 (p 19, 40). Corrected article: reciprocal is y = a/x (not x/a); missing table values filled (y = 13 at x = 8 for y = 2x - 3; y = 6 at x = 2 for y = x² + 2x - 2); figure label y = 2x + 3 fixed to y = 2x - 3. Article's textbook pg 305-309 wrong; cited 7.4 and 7.6. |
+| 28 Sketching Curves | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C2.11/E2.11 (p 19, 41). Turning points by completing the square (syllabus) instead of the article's x = -b/2a. Article's textbook pg 239-240 wrong; cited 7.3, 7.4, 2.10 by page. |
+| 29 Differentiation | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E2.12 only (p 41). Article mentions points of inflection; left out (syllabus: not expected). Article says 'watch this video' but no link was captured. |
+| 30 Functions | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E2.13 only (p 42). Key Terms for Topic 2. Syllabus example fg(x) for f(x) = 3/(x + 2), g(x) = (3x + 5)² used. |
+| 31 Coordinates | done 6 Dec 2026 | 2 checked 6 Dec (Chrome) | C3.1/E3.1 (p 20, 43). Article's textbook pg 246-253 is Section 7.4; cited Section 7.1 pp 239-240 by page. Distance between points only previewed (Lesson 34). |
 | 32 Drawing Linear Graphs | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C3.2/E3.2 (p 20, 43); Core and Extended notes differ (Core: y = mx + c or a table). Article's textbook pg 254-255 is Section 7.5; cited 7.1 and 7.3. Article practice 'line through (1, 3) and (3, -1)' kept for Lesson 35. |
 
 ## Quizzes
@@ -45,7 +45,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 2 Algebra and Graphs | done 6 Dec 2026: tools/quizzes/igcse-quiz02-algebra-and-graphs-source.md, 15 questions (9 MC, 6 numerical), checked in Python, converts. L19 and L22 have two questions each. |
 
 ## Video check backlog
-Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: videos for Lessons 2-11 checked (all 10:00 or shorter, embeddable) and added to tools/videos.py; lessons re-rendered. Cloud runs: if YouTube is unreachable, leave the gap here and it will be cleared the same way.
+Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: videos for Lessons 2-11 checked (all 10:00 or shorter, embeddable) and added to tools/videos.py; lessons re-rendered. From 6 Dec 2026 (Mush): always check YouTube for every lesson before it is pushed, using Chrome. If YouTube is unreachable, leave the gap here and it will be cleared the same way.
 
 - Cloud run 5 Dec 2026 (late): no Chrome; WebFetch of YouTube gives duration only (no playableInEmbed).
   - L12 Rates: no video confirmed. Corbettmaths speed-distance-time o8DSb6D-0fw is 13:52 and dOnpaBN5DAk 17:52 (both too long); dHVK7IeLGT8 unreadable. Find a speed/density video under 10:00.
@@ -54,7 +54,7 @@ Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: vide
   - L15 Time and Money: no video in either saved article; find one on time zones/timetables and one on currency conversion.
   - L16 Exponential Growth and Decay: saved article embeds filesusr.com/html/2b2e4b_d767b483cae16e027c4ea8ac7906fbf4.html (paper-folding video; same page as C1.8/C1.9). Resolve its YouTube id and check length.
 
-- Cloud run 6 Dec 2026 (morning): Lessons 17-31 built without videos (no Chrome; YouTube not checked). None of the saved articles for L17-L31 contains a YouTube id or filesusr embed: L17 Surds, L21 Indices II, L23 Inequalities and L29 Differentiation have an empty video placeholder; L31 links a Khan Academy page only. Find up to 3 videos (10:00 or shorter, embeddable) for each of L17-L31.
+- Cleared 6 Dec 2026 (morning, Chrome): Lessons 17-31 now have 2-3 checked videos each (all 10:00 or shorter, playableInEmbed true, status OK).
 
 ## Textbook references
 Resolved 5 Dec 2026: Brian supplied the textbook. Index of sections, worked-example pages and exercises (printed pages) is `textbook-index.md` in the private repo Mucri/igcse-maths-wix. Lessons 1-16 re-cited from it (L7 Indices = Section 5.4 pp 189-192 confirmed; L16 corrected to Section 1.6 pp 33-35 and p 13, the course article's 189-192 was a slip). Chapter exercise numbers restart per chapter, so cite section + exercise + page.

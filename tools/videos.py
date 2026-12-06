@@ -115,4 +115,135 @@ V = {
      dict(id='mhO_ANLBKXo', title='GCSE Maths - Plotting a Line by Finding Where it Crosses the Axes', channel='Cognito', length='3:47',
           section='3. Lines in Other Forms', look='The cover-up method for equations like 3x + 2y = 6.'),
  ],
+ # L17 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 17: [
+     dict(id='wzAotwNPhm8', title='GCSE Maths - What on Earth are Surds??? And How do You Simplify Them? (Part 1/3)', channel='Cognito', length='5:37',
+          section='1. What Is a Surd? Simplifying Surds', look=''),
+     dict(id='ApPCgZWxzro', title='GCSE Maths - Surd Rules and Simplifying Expressions Containing Surds (Part 2/3)', channel='Cognito', length='7:50',
+          section='2. Calculating with Surds', look=''),
+     dict(id='-5Z0xfYr0yE', title='GCSE Maths - How to Rationalise the Denominator of a Surd (Part 3/3)', channel='Cognito', length='5:27',
+          section='3. Rationalising the Denominator', look=''),
+ ],
+ # L18 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 18: [
+     dict(id='QvxWrYtzrtM', title='GCSE Maths - Expressions vs Equations', channel='Cognito', length='2:02',
+          section='1. Letters as Generalised Numbers', look='The difference between an expression, an equation and a formula.'),
+     dict(id='ZkC2FX5TOJ8', title='Substitution into Expressions', channel='corbettmaths', length='3:33',
+          section='2. Substituting into Expressions', look=''),
+     dict(id='t8Z9SUFcAR4', title='Substitution into formula: GCSE maths revision tutor', channel='Oxford Mathematics Education - Yarm', length='3:34',
+          section='3. Substituting into Formulas', look=''),
+ ],
+ # L19 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 19: [
+     dict(id='g9VIuFYB98g', title='GCSE Maths - How to Simplify Expressions by Collecting Like Terms', channel='Cognito', length='4:41',
+          section='1. Simplifying by Collecting Like Terms', look=''),
+     dict(id='Dvo1Q-yBBhk', title='GCSE Maths - How to Expand Double Brackets', channel='Cognito', length='4:40',
+          section='2. Expanding Brackets', look=''),
+     dict(id='3kE_Q-JdlO4', title='GCSE Maths - Factorising Quadratics - Part 1 (When the x² Coefficient is 1)', channel='Cognito', length='6:23',
+          section='4. Factorising Quadratics and Completing the Square [Extended]', look=''),
+ ],
+ # L20 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 20: [
+     dict(id='nmINoGS5A5M', title='The Maths Prof: Simplifying Algebraic Fractions', channel='The Maths Prof', length='8:47',
+          section='1. Simplifying Algebraic Fractions', look=''),
+     dict(id='c89f9IewdkI', title='Dividing Algebraic Fractions', channel='corbettmaths', length='5:32',
+          section='2. Multiplying and Dividing Algebraic Fractions', look=''),
+     dict(id='w3JewxYjiNs', title='Adding Algebraic Fractions', channel='corbettmaths', length='7:00',
+          section='3. Adding and Subtracting Algebraic Fractions', look=''),
+ ],
+ # L21 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 21: [
+     dict(id='tHCM6qNdVSc', title='GCSE Maths - How to Multiply and Divide Numbers With Powers (Powers Part 2/6)', channel='Cognito', length='6:33',
+          section='1. The Rules of Indices with Letters', look=''),
+     dict(id='DvNYkbafpIY', title='GCSE Maths - What to do when Powers are Fractions (Powers Part 6/6)', channel='Cognito', length='6:55',
+          section='2. Fractional Indices with Letters (Extended)', look=''),
+     dict(id='lLf9SiO7T38', title='Equations involving Indices', channel='Jacob Sichamba Online Math', length='6:10',
+          section='3. Solving Equations with the Unknown in the Index', look=''),
+ ],
+ # L22 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 22: [
+     dict(id='9FuR91H8EVU', title='GCSE Maths - How to Solve Algebraic Equations (Part 1 of 3)', channel='Cognito', length='6:12',
+          section='1. Constructing and Solving Linear Equations', look=''),
+     dict(id='68hMhae269k', title='GCSE Maths - How to Solve Simultaneous Equations - Using the Elimination Technique', channel='Cognito', length='8:21',
+          section='2. Simultaneous Equations', look=''),
+     dict(id='maejPmUzqpM', title='GCSE Maths - Solving Quadratics Using the Quadratic Formula', channel='Cognito', length='5:26',
+          section='3. Quadratic Equations (Extended)', look=''),
+ ],
+ # L23 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 23: [
+     dict(id='e_tY6X5PwWw', title='GCSE Maths - What are Inequalities? (Inequalities Part 1)', channel='Cognito', length='5:31',
+          section='1. Representing and Interpreting Inequalities', look=''),
+     dict(id='u-YNzmlZWeg', title='GCSE Maths - Solving Algebraic Inequalities with 1 Inequality Sign (Inequalities Part 2)', channel='Cognito', length='4:31',
+          section='2. Solving Linear Inequalities', look=''),
+     dict(id='aexvnpH-jhI', title='Inequalities and Regions on Graphs - Corbettmaths', channel='corbettmaths', length='5:03',
+          section='3. Inequalities and Regions on a Graph', look=''),
+ ],
+ # L24 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 24: [
+     dict(id='pLC_GqWxU2s', title='Sequences (Term-to-term Rule) - GCSE Maths', channel='1st Class Maths', length='9:32',
+          section='1. Continuing Sequences and Term-to-Term Rules', look=''),
+     dict(id='RAjTpz3yQ3Q', title='GCSE Maths - How to Write Expressions for the nth term of Arithmetic Sequences', channel='Cognito', length='6:14',
+          section='2. The nth Term of a Linear Sequence', look=''),
+     dict(id='7Isa4P8lISc', title='Finding the nth term of a Quadratic Sequence - GCSE Higher Maths', channel='1st Class Maths', length='5:43',
+          section='3. Quadratic, Cubic and Exponential Sequences', look=''),
+ ],
+ # L25 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 25: [
+     dict(id='eGKT1EFseJc', title='GCSE Maths - How to Write Algebraic Expressions for Directly Proportional Relationships', channel='Cognito', length='5:43',
+          section='1. Direct Proportion', look=''),
+     dict(id='OCZSFmHnNI4', title='GCSE Maths - What Does Inversely Proportional Mean?', channel='Cognito', length='4:34',
+          section='2. Inverse Proportion', look=''),
+ ],
+ # L26 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 26: [
+     dict(id='YrTfh2VChJo', title='GCSE Maths - How to Use Conversion Graphs', channel='Cognito', length='3:09',
+          section='1. Conversion Graphs and Graphs from Data', look=''),
+     dict(id='oxOiuqUfWKA', title='Distance Time Graphs - Corbettmaths', channel='corbettmaths', length='8:09',
+          section='2. Distance&ndash;Time (Travel) Graphs', look=''),
+     dict(id='SCEFAyLzGAc', title='Velocity-Time Graphs - GCSE Maths', channel="Jack's Maths", length='5:22',
+          section='3. Speed&ndash;Time Graphs (Extended)', look=''),
+ ],
+ # L27 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 27: [
+     dict(id='fV6zQwIMUx8', title='GCSE Maths - How Do You Plot A Quadratic Curve?', channel='Cognito', length='5:27',
+          section='2. Quadratic Graphs and Solving Equations', look=''),
+     dict(id='1xmdZ2Wqznc', title='GCSE Maths - What are Reciprocal Graphs?', channel='Cognito', length='4:42',
+          section='3. Reciprocal, Cubic and Other Graphs', look=''),
+     dict(id='z9ZNgByfccs', title='Exponential Graphs - GCSE Maths', channel='Brainstorm - Maths and Science', length='3:02',
+          section='4. Exponential Graphs, Growth and Decay (Extended)', look=''),
+ ],
+ # L28 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 28: [
+     dict(id='ia51_eXDAQ0', title='GCSE Maths - What are Quadratic Graphs?', channel='Cognito', length='2:47',
+          section='2. Sketching Quadratics', look=''),
+     dict(id='nTQDu_r8mjA', title='How to sketch quadratic graphs (by completing the square)', channel='64 maths', length='9:00',
+          section='2. Sketching Quadratics', look='Finding the turning point by completing the square.'),
+     dict(id='wCA1VskgTag', title='GCSE Maths - What are Cubic Graphs & How to Plot Them', channel='Cognito', length='4:50',
+          section='3. Sketching Cubics (Extended)', look=''),
+ ],
+ # L29 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 29: [
+     dict(id='XWGlr-wtnf8', title='Differentiation (Power Rule)', channel='1st Class Maths', length='9:00',
+          section='2. Differentiating axⁿ', look=''),
+     dict(id='1Jx0D8HBQ9s', title='IGCSE Maths Differentiation: Stationary Points', channel='Bun P Tutoring', length='7:09',
+          section='3. Stationary Points', look=''),
+     dict(id='y9M6kmgSnw8', title='Differentiation (Maxima and Minima)', channel='1st Class Maths', length='9:23',
+          section='4. Maximum or Minimum?', look=''),
+ ],
+ # L30 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 30: [
+     dict(id='ZRQJGecu1fs', title='Function Notation - GCSE Higher Maths', channel='1st Class Maths', length='4:56',
+          section='1. Functions and Function Notation', look=''),
+     dict(id='zpF9nbjResY', title='Inverse Functions - Corbettmaths', channel='corbettmaths', length='5:37',
+          section='3. Inverse Functions', look=''),
+     dict(id='lSRehCwoxs8', title='Composite Functions - GCSE Higher Maths', channel='1st Class Maths', length='5:15',
+          section='4. Composite Functions', look=''),
+ ],
+ # L31 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 31: [
+     dict(id='8h5oiIEVDRY', title='Introduction to Coordinate Plane: X-axis, Y-axis, Origin, Coordinates or Ordered pairs, Quadrants', channel='GoTutor Math', length='3:32',
+          section='1. The Cartesian Plane', look=''),
+     dict(id='5oGFVc7Dbn8', title='How to Plot Points on a Coordinate Plane (All 4 Quadrants)', channel='GoTutor Math', length='4:30',
+          section='2. Reading and Plotting Points', look=''),
+ ],
 }
