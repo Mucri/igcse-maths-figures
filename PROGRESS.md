@@ -34,6 +34,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 27 Graphs of Functions | done 6 Dec 2026 | pending (backlog) | C2.10/E2.10 (p 19, 40). Corrected article: reciprocal is y = a/x (not x/a); missing table values filled (y = 13 at x = 8 for y = 2x - 3; y = 6 at x = 2 for y = x² + 2x - 2); figure label y = 2x + 3 fixed to y = 2x - 3. Article's textbook pg 305-309 wrong; cited 7.4 and 7.6. |
 | 28 Sketching Curves | done 6 Dec 2026 | pending (backlog) | C2.11/E2.11 (p 19, 41). Turning points by completing the square (syllabus) instead of the article's x = -b/2a. Article's textbook pg 239-240 wrong; cited 7.3, 7.4, 2.10 by page. |
 | 29 Differentiation | done 6 Dec 2026 | pending (backlog) | E2.12 only (p 41). Article mentions points of inflection; left out (syllabus: not expected). Article says 'watch this video' but no link was captured. |
+| 30 Functions | done 6 Dec 2026 | pending (backlog) | E2.13 only (p 42). Key Terms for Topic 2. Syllabus example fg(x) for f(x) = 3/(x + 2), g(x) = (3x + 5)² used. |
 
 ## Quizzes
 | Topic | Status |
