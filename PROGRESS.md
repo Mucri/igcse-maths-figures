@@ -40,6 +40,8 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 ## Quizzes
 | Topic | Status |
 |---|---|
+| 1 Number | done 6 Dec 2026: tools/quizzes/igcse-quiz01-number-source.md, 15 questions (8 MC, 7 numerical), answers checked in Python, converts with text2qti. 17 lessons in 15 questions, so L1+L2 and L3+L14 share questions. |
+| 2 Algebra and Graphs | done 6 Dec 2026: tools/quizzes/igcse-quiz02-algebra-and-graphs-source.md, 15 questions (9 MC, 6 numerical), checked in Python, converts. L19 and L22 have two questions each. |
 
 ## Video check backlog
 Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: videos for Lessons 2-11 checked (all 10:00 or shorter, embeddable) and added to tools/videos.py; lessons re-rendered. Cloud runs: if YouTube is unreachable, leave the gap here and it will be cleared the same way.
@@ -50,6 +52,8 @@ Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: vide
   - L14 Using a Calculator: saved article links JjvDmqD_5DQ; WebFetch blocked (redirect). Check it.
   - L15 Time and Money: no video in either saved article; find one on time zones/timetables and one on currency conversion.
   - L16 Exponential Growth and Decay: saved article embeds filesusr.com/html/2b2e4b_d767b483cae16e027c4ea8ac7906fbf4.html (paper-folding video; same page as C1.8/C1.9). Resolve its YouTube id and check length.
+
+- Cloud run 6 Dec 2026 (morning): Lessons 17-31 built without videos (no Chrome; YouTube not checked). None of the saved articles for L17-L31 contains a YouTube id or filesusr embed: L17 Surds, L21 Indices II, L23 Inequalities and L29 Differentiation have an empty video placeholder; L31 links a Khan Academy page only. Find up to 3 videos (10:00 or shorter, embeddable) for each of L17-L31.
 
 ## Textbook references
 Resolved 5 Dec 2026: Brian supplied the textbook. Index of sections, worked-example pages and exercises (printed pages) is `textbook-index.md` in the private repo Mucri/igcse-maths-wix. Lessons 1-16 re-cited from it (L7 Indices = Section 5.4 pp 189-192 confirmed; L16 corrected to Section 1.6 pp 33-35 and p 13, the course article's 189-192 was a slip). Chapter exercise numbers restart per chapter, so cite section + exercise + page.
