@@ -35,6 +35,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 28 Sketching Curves | done 6 Dec 2026 | pending (backlog) | C2.11/E2.11 (p 19, 41). Turning points by completing the square (syllabus) instead of the article's x = -b/2a. Article's textbook pg 239-240 wrong; cited 7.3, 7.4, 2.10 by page. |
 | 29 Differentiation | done 6 Dec 2026 | pending (backlog) | E2.12 only (p 41). Article mentions points of inflection; left out (syllabus: not expected). Article says 'watch this video' but no link was captured. |
 | 30 Functions | done 6 Dec 2026 | pending (backlog) | E2.13 only (p 42). Key Terms for Topic 2. Syllabus example fg(x) for f(x) = 3/(x + 2), g(x) = (3x + 5)² used. |
+| 31 Coordinates | done 6 Dec 2026 | pending (backlog) | C3.1/E3.1 (p 20, 43). Article's textbook pg 246-253 is Section 7.4; cited Section 7.1 pp 239-240 by page. Distance between points only previewed (Lesson 34). |
 
 ## Quizzes
 | Topic | Status |
