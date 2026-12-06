@@ -569,4 +569,11 @@ V = {
      dict(id='DwM6MrGq1h4', title='Reading Cumulative Frequency Graphs - Corbettmaths', channel='corbettmaths', length='4:11',
           section='3. Median, Quartiles and IQR', look=''),
  ],
+ # L70 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 70: [
+     dict(id='wGzp-wM90EU', title='Drawing Histograms - Corbettmaths', channel='corbettmaths', length='4:42',
+          section='2. Drawing a Histogram', look=''),
+     dict(id='vhcikRsrdJo', title='Histogram Finding Frequency - Corbettmaths', channel='corbettmaths', length='2:23',
+          section='3. Reading Frequencies From a Histogram', look=''),
+ ],
 }
