@@ -44,7 +44,7 @@ s3 = card(h2("3. Finding a Missing Angle and Using Bearings") +
            p("(a) tan B = 8/6, so B = tan⁻¹(8/6) = <strong>53.1°</strong>.") +
            p("(b) sin x = 5/9, so x = sin⁻¹(5/9) = <strong>33.7°</strong>.") +
            p("Check (a): 8 &gt; 6, so B should be more than 45° ✓.", "color:#4A5568;")) +
-    fig("fig52-3-bearing-shortest.png", 3, "Left: a journey 10 km east then 8 km north; the bearing is measured clockwise from north. Right: the perpendicular from P is the shortest distance to the line.",
+    fig("fig52-3-bearing-shortest.png", 2, "Left: a journey 10 km east then 8 km north; the bearing is measured clockwise from north. Right: the perpendicular from P is the shortest distance to the line.",
         "Left: a north line at the start point; the ship goes 10 km east and then 8 km north; a red dashed line joins start to finish; an orange arc shows the bearing measured clockwise from north to the dashed line. Right: a point P above a horizontal line; a red perpendicular from P to the line is marked shortest, and two grey dashed slanting lines from P to the line are longer.", 720) +
     worked(3, p("A ship sails 10 km due east and then 8 km due north. Find (a) its distance from the start, (b) its bearing from the start."),
            p("(a) d = √(10² + 8²) = √164 = <strong>12.8 km</strong>.") +
@@ -53,13 +53,13 @@ s3 = card(h2("3. Finding a Missing Angle and Using Bearings") +
 
 s4 = card(h2("4. Elevation, Depression and Shortest Distance (Extended)") +
     p("An <strong>angle of elevation</strong> is measured <strong>up</strong> from the horizontal to a line of sight. An <strong>angle of depression</strong> is measured <strong>down</strong> from the horizontal. The angle of depression from A to B equals the angle of elevation from B to A (alternate angles).") +
-    fig("fig52-2-elevation-depression.png", 2, "Left: the angle of elevation of the top of a tree. Right: the angle of depression of a boat from the top of a cliff.",
+    fig("fig52-2-elevation-depression.png", 3, "Left: the angle of elevation of the top of a tree. Right: the angle of depression of a boat from the top of a cliff.",
         "Left: a tree on level ground; an orange line of sight from a point on the ground to the top of the tree makes the angle of elevation with the horizontal ground. Right: a cliff with a dashed horizontal line from its top; an orange line of sight down to a boat on the sea makes the angle of depression with the horizontal.", 720) +
     worked(4, p("(a) A tree casts a shadow 15 m long. The angle of elevation of the sun is 30°. Find the height of the tree. (b) From the top of an 80 m cliff, the angle of depression of a boat is 25°. How far is the boat from the foot of the cliff?"),
            p("(a) tan 30° = h/15, so h = 15 × tan 30° = <strong>8.66 m</strong>.") +
            p("(b) The angle of elevation of the cliff top from the boat is also 25°. tan 25° = 80/d, so d = 80 ÷ tan 25° = <strong>172 m</strong>.") +
            p("Check (b): a small angle means the boat is far away compared with the cliff height ✓.", "color:#4A5568;")) +
-    p("The <strong>shortest distance</strong> from a point to a line is along the <strong>perpendicular</strong> (Figure 52.3). Any slanting line to the line is a hypotenuse, so it is longer.") +
+    p("The <strong>shortest distance</strong> from a point to a line is along the <strong>perpendicular</strong> (Figure 52.2). Any slanting line to the line is a hypotenuse, so it is longer.") +
     worked(5, p("(Extended) A straight road runs past a house H. A point R on the road is 12 km from H, and the angle between HR and the road is 52°. Find the shortest distance from the house to the road."),
            p("The shortest distance is the perpendicular HF, opposite the 52° angle in right-angled triangle HFR, with hypotenuse HR = 12 km.") +
            p("HF = 12 × sin 52° = <strong>9.46 km</strong>.") +
