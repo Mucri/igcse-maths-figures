@@ -105,4 +105,4 @@ Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: vide
 Resolved 5 Dec 2026: Brian supplied the textbook. Index of sections, worked-example pages and exercises (printed pages) is `textbook-index.md` in the private repo Mucri/igcse-maths-wix. Lessons 1-16 re-cited from it (L7 Indices = Section 5.4 pp 189-192 confirmed; L16 corrected to Section 1.6 pp 33-35 and p 13, the course article's 189-192 was a slip). Chapter exercise numbers restart per chapter, so cite section + exercise + page.
 
 ## Cartridge
-Not built yet (built after Quiz 9; partial test builds allowed).
+Built 6 Dec 2026: dist/igcse-0580-course.imscc (one module, 9 topic headers, 70 lesson pages, 9 quizzes of 15 questions; `python3 tools/build_cartridge.py dist/igcse-0580-course.imscc out tools/quizzes`). All 183 figure URLs point at files on main. Not yet test-imported into Canvas. Rebuild after any lesson or quiz change.
