@@ -53,6 +53,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 46 Units of Measure | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C5.1/E5.1 (p 25, 49), same wording. Article examples and practice used (2.5 km, 3 m2, 5000 cm3, 0.2 m3, field 80x50, tank 500 l, 6 boxes, 5 cm cube). Textbook: article's pg 103 is the Chapter 3 opening; Section 3.5 Exercise 7 for practice. |
 | 47 Area and Perimeter | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C5.2/E5.2 (p 25, 49), same wording. Article examples and practice used. Article says no formulas are given; syllabus says the triangle formula is given (corrected). Textbook 3.1 pp 104-107 (article pg 104-108). |
 | 48 Circles, Arcs and Sectors | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C5.3/E5.3 (p 25, 49); Core sector angles are factors of 360, Extended adds major sectors. Article examples and practice used (r 8, r 6 60 deg, arc 5pi r 10). Textbook 3.2 pp 108-111 and 3.3 pp 112-114 (article pg 108-118). |
+| 49 Surface Area and Volume | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C5.4/E5.4 (p 25, 49), same wording. Article examples and practice used. Article's cylindrical-sector practice gives no sector angle; used 90 deg. Textbook 3.5 pp 118-124 and 3.6 pp 125-127. |
 
 ## Quizzes
 | Topic | Status |

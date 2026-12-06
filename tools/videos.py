@@ -386,4 +386,13 @@ V = {
      dict(id='jmFw7xZNZ_I', title='Area of a Sector - Corbettmaths', channel='corbettmaths', length='8:09',
           section='3. Arc Length and Sector Area', look=''),
  ],
+ # L49 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 49: [
+     dict(id='_QdIzOVcjNI', title='How to Find the Volume of Cylinders & Prisms', channel='Cognito', length='3:28',
+          section='1. Cuboids and Prisms', look=''),
+     dict(id='n0t3x-I5d5A', title='Surface Area of a Cylinder - Corbettmaths', channel='corbettmaths', length='4:25',
+          section='2. Cylinders', look=''),
+     dict(id='e_jqJtObKfI', title='GCSE Maths - How to find the Volumes of Cones and Pyramids', channel='Cognito', length='2:30',
+          section='3. Pyramids and Cones', look=''),
+ ],
 }
