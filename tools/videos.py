@@ -395,4 +395,13 @@ V = {
      dict(id='e_jqJtObKfI', title='GCSE Maths - How to find the Volumes of Cones and Pyramids', channel='Cognito', length='2:30',
           section='3. Pyramids and Cones', look=''),
  ],
+ # L50 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 50: [
+     dict(id='EoMPwuBBYq8', title='GCSE Maths - How to find the Area of Compound Shapes', channel='Cognito', length='4:36',
+          section='1. Compound Shapes: Area and Perimeter', look=''),
+     dict(id='3WTGjeOi9ks', title='Area of a Quarter Circle - Corbettmaths', channel='corbettmaths', length='5:22',
+          section='2. Parts of Shapes', look=''),
+     dict(id='j06P-oKn094', title='How to Find the Volume of a Frustum', channel='Cognito', length='3:51',
+          section='4. Parts of Solids: Hemispheres and Frustums', look=''),
+ ],
 }
