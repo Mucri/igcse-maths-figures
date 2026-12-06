@@ -323,4 +323,13 @@ V = {
      dict(id='2ZS3z4mksyw', title='Similar Shapes Length, Area and Volume', channel='Maths Genie', length='6:14',
           section='3. Areas and Volumes of Similar Shapes (Extended)', look=''),
  ],
+ # L42 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 42: [
+     dict(id='rNURPkUEvg0', title='Line Symmetry - Corbettmaths', channel='corbettmaths', length='5:46',
+          section='1. Line Symmetry', look=''),
+     dict(id='YUCUcFBuFbU', title='Rotational Symmetry - Corbettmaths', channel='corbettmaths', length='6:53',
+          section='2. Rotational Symmetry', look=''),
+     dict(id='lE3ORTCRwlA', title='Planes of Symmetry in 3D Shapes - GCSE Maths - Mr Mathematics', channel='Jonathan Robinson', length='3:41',
+          section='4. Symmetry of Solids (Extended)', look=''),
+ ],
 }
