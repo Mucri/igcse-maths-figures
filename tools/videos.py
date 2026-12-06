@@ -368,4 +368,13 @@ V = {
      dict(id='7xAGhkI1ePk', title='Converting Metric Units of Volume', channel='corbettmaths', length='2:47',
           section='3. Units of Volume', look=''),
  ],
+ # L47 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 47: [
+     dict(id='6UCVcYnjBG4', title='Perimeter - Corbettmaths', channel='corbettmaths', length='6:25',
+          section='1. Perimeter', look=''),
+     dict(id='uj6k22WubCk', title='Area of Parallelograms - How to Find the Area of a Parallelogram', channel='Math with Mr. J', length='4:30',
+          section='3. Area of Parallelograms and Trapeziums', look=''),
+     dict(id='jWX9KNToIcA', title='Area of a Trapezium - Corbettmaths', channel='corbettmaths', length='3:50',
+          section='3. Area of Parallelograms and Trapeziums', look=''),
+ ],
 }

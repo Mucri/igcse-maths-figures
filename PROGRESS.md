@@ -51,6 +51,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 44 Circle Theorems I | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.7/E4.7 (p 24, 48). Article examples used (diameter 10 cm, AOB 120). Article practice 'angle OPA is 30 degrees' contradicts tangent-radius 90; replaced with angle OTP = 30. Textbook 4.6 pp 158-165. |
 | 45 Circle Theorems II | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E4.8 only (p 48). Key Terms for Topic 4. Article examples used (equal chords 5 cm, HJ = HK = 8 cm). Article's 'bisector of EF passes through G, so G is the centre' is not valid for one chord; reworded with two chords. Textbook 4.6 pp 158-165 and 3.4 pp 115-117 (article's pg 162-166 overlaps 4.7 Constructions). |
 | 46 Units of Measure | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C5.1/E5.1 (p 25, 49), same wording. Article examples and practice used (2.5 km, 3 m2, 5000 cm3, 0.2 m3, field 80x50, tank 500 l, 6 boxes, 5 cm cube). Textbook: article's pg 103 is the Chapter 3 opening; Section 3.5 Exercise 7 for practice. |
+| 47 Area and Perimeter | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C5.2/E5.2 (p 25, 49), same wording. Article examples and practice used. Article says no formulas are given; syllabus says the triangle formula is given (corrected). Textbook 3.1 pp 104-107 (article pg 104-108). |
 
 ## Quizzes
 | Topic | Status |
