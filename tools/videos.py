@@ -280,4 +280,11 @@ V = {
      dict(id='DWyaGrTA884', title='Linear graphs and parallel lines - Corbettmaths', channel='corbettmaths', length='5:16',
           section='1. Parallel Lines Have Equal Gradients', look=''),
  ],
+ # L37 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 37: [
+     dict(id='tXxIwT6ZSwQ', title='GCSE Maths - Perpendicular Lines', channel='Cognito', length='5:20',
+          section='1. Perpendicular Gradients', look=''),
+     dict(id='PrwhdgnLK5k', title='Perpendicular graphs - Corbettmaths', channel='corbettmaths', length='8:03',
+          section='2. The Equation of a Perpendicular Line', look=''),
+ ],
 }
