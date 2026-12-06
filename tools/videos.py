@@ -359,4 +359,13 @@ V = {
      dict(id='XUus6-9E9sQ', title='Everything About Circle Theorems - In 3 minutes!', channel='EasiAsPi', length='4:11',
           section='4. Problems Using Several Circle Properties', look=''),
  ],
+ # L46 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 46: [
+     dict(id='1az6Gjb2wtk', title='Converting Metric Units for Length', channel='corbettmaths', length='6:58',
+          section='1. Length, Mass and Capacity', look=''),
+     dict(id='nv26rIqbc4g', title='Converting Metric Units of Area', channel='corbettmaths', length='4:23',
+          section='2. Units of Area', look=''),
+     dict(id='7xAGhkI1ePk', title='Converting Metric Units of Volume', channel='corbettmaths', length='2:47',
+          section='3. Units of Volume', look=''),
+ ],
 }

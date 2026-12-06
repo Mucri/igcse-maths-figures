@@ -50,6 +50,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 43 Angles | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.6/E4.6 (p 23, 48); E adds irregular polygons. Article examples used (90+120+x, 60+y, 70/45 triangle, 90/120/80 quad, octagon, hexagon exterior). Article's textbook pg 156-157 is Section 4.5 Congruence; cited Section 4.1 Fundamental results pp 137-140. |
 | 44 Circle Theorems I | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.7/E4.7 (p 24, 48). Article examples used (diameter 10 cm, AOB 120). Article practice 'angle OPA is 30 degrees' contradicts tangent-radius 90; replaced with angle OTP = 30. Textbook 4.6 pp 158-165. |
 | 45 Circle Theorems II | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E4.8 only (p 48). Key Terms for Topic 4. Article examples used (equal chords 5 cm, HJ = HK = 8 cm). Article's 'bisector of EF passes through G, so G is the centre' is not valid for one chord; reworded with two chords. Textbook 4.6 pp 158-165 and 3.4 pp 115-117 (article's pg 162-166 overlaps 4.7 Constructions). |
+| 46 Units of Measure | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C5.1/E5.1 (p 25, 49), same wording. Article examples and practice used (2.5 km, 3 m2, 5000 cm3, 0.2 m3, field 80x50, tank 500 l, 6 boxes, 5 cm cube). Textbook: article's pg 103 is the Chapter 3 opening; Section 3.5 Exercise 7 for practice. |
 
 ## Quizzes
 | Topic | Status |
@@ -57,7 +58,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 1 Number | done 6 Dec 2026: tools/quizzes/igcse-quiz01-number-source.md, 15 questions (8 MC, 7 numerical), answers checked in Python, converts with text2qti. 17 lessons in 15 questions, so L1+L2 and L3+L14 share questions. |
 | 2 Algebra and Graphs | done 6 Dec 2026: tools/quizzes/igcse-quiz02-algebra-and-graphs-source.md, 15 questions (9 MC, 6 numerical), checked in Python, converts. L19 and L22 have two questions each. |
 | 3 Coordinate Geometry | done 6 Dec 2026: tools/quizzes/igcse-quiz03-coordinate-geometry-source.md, 15 questions (8 MC, 7 numerical), answers checked in Python, converts with text2qti. Lessons 31-33 and 37 have 2 questions each, L34 and L35 have 3, L36 has 1. |
-| 4 Geometry | done 6 Dec 2026: tools/quizzes/igcse-quiz04-geometry-source.md, 15 questions (5 MC, 10 numerical), answers checked in Python, converts with text2qti. L40 and L41 have 3 questions each, L38, L42, L43, L44 have 2, L39 and L45 have 1 (Q8, Q14, Q15 marked Extended). |
+| 4 Geometry | done 6 Dec 2026: tools/quizzes/igcse-quiz04-geometry-source.md, 15 questions (5 MC, 10 numerical), answers checked in Python, converts with text2qti. L41 has 3 questions, L38, L40, L42, L43 and L44 have 2 each, L39 and L45 have 1 (Q8, Q14, Q15 marked Extended). |
 
 ## Video check backlog
 Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: videos for Lessons 2-11 checked (all 10:00 or shorter, embeddable) and added to tools/videos.py; lessons re-rendered. From 6 Dec 2026 (Mush): always check YouTube for every lesson before it is pushed, using Chrome. If YouTube is unreachable, leave the gap here and it will be cleared the same way.
