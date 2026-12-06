@@ -314,4 +314,13 @@ V = {
      dict(id='pm8i-thxvCo', title='GCSE Maths - What are Bearings?', channel='Cognito', length='5:28',
           section='3. Three-Figure Bearings', look=''),
  ],
+ # L41 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 41: [
+     dict(id='8-4KQw8unfY', title='GCSE Maths - Similar Shapes', channel='Cognito', length='5:19',
+          section='1. Similar Shapes and the Scale Factor', look=''),
+     dict(id='GlD88EpEJVo', title='Similar Shapes: Areas', channel='corbettmaths', length='8:59',
+          section='3. Areas and Volumes of Similar Shapes (Extended)', look=''),
+     dict(id='2ZS3z4mksyw', title='Similar Shapes Length, Area and Volume', channel='Maths Genie', length='6:14',
+          section='3. Areas and Volumes of Similar Shapes (Extended)', look=''),
+ ],
 }
