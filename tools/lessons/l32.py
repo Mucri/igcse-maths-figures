@@ -9,9 +9,10 @@ def fig(f, k, cap, alt, width=640): return figure(FOLD, f, "Figure 32.%d" % k, c
 obj = objectives([dict(
     code="3.2", name="Drawing linear graphs", page="20 (Core) and 43 (Extended)",
     core=[("Draw straight-line graphs for linear equations.",
-           "Examples include: y = −2x + 5, y = 7 − 4x, 3x + 2y = 5.")],
-    ext=[],
-    extra_note="E3.2 has the same wording as C3.2, so this lesson is the same for Core and Extended candidates.")],
+           "Equations will be given in the form y = mx + c (e.g. y = −2x + 5), unless a table of values is given.")],
+    ext=[("Draw straight-line graphs for linear equations (Extended: the equation may be in any linear form).",
+          "Examples include: y = −2x + 5; y = 7 − 4x; 3x + 2y = 5.")],
+    extra_note="The statement is the same for Core and Extended; only the notes differ. Core questions give the equation as y = mx + c or give a table of values; Extended questions also use forms such as 3x + 2y = 5 (Section 3).")],
     p("You need Lesson 31 (plotting coordinates in all four quadrants) and Lesson 18 (substituting numbers into an expression). You should be able to:") +
     ul(["work out 2 × (−3) − 1 = −7 and 5 − 3 × (−2) = 11 without a calculator",
         "rearrange a simple equation, e.g. make y the subject of 2y = 6 − 3x (Lesson 22)"]))
