@@ -429,4 +429,13 @@ V = {
      dict(id='PF2nmCVSUEs', title='Exact Trig Values - Hand Trick - Trigonometry - Maths - FuseSchool', channel='FuseSchool - Global Education', length='4:07',
           section='2. The Table of Exact Values', look=''),
  ],
+ # L54 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 54: [
+     dict(id='g9iKAGKIqa8', title='Sine Graph - GCSE Further Maths - Corbettmaths', channel='corbettmaths', length='7:00',
+          section='1. The Graphs of y = sin x and y = cos x', look=''),
+     dict(id='bRy04OtzCSw', title='Tangent Graph - GCSE Further Maths - Corbettmaths', channel='corbettmaths', length='6:50',
+          section='2. The Graph of y = tan x', look=''),
+     dict(id='2usVyTSYDyw', title='Solving simple trig equations', channel='Brandon Grasley', length='6:27',
+          section='3. Solving sin x = k and cos x = k', look=''),
+ ],
 }
