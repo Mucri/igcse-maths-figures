@@ -264,4 +264,13 @@ V = {
      dict(id='OXas5RjLLYk', title='Given the midpoint and coordinates of point A, to find the coordinates of point B', channel='Jacob Sichamba Online Math', length='2:45',
           section='4. Problems Using Length and Midpoint', look=''),
  ],
+ # L35 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 35: [
+     dict(id='ys0Dxj-jKTk', title='GCSE Maths - How to Find the Equation of a Straight Line (y = mx + c)', channel='Cognito', length='4:28',
+          section='2. The Equation from a Graph', look=''),
+     dict(id='ZJOezY0xfr0', title='Equation of a Line Through a Point - Corbettmaths', channel='corbettmaths', length='8:13',
+          section='3. The Equation from a Point and a Gradient, or Two Points', look=''),
+     dict(id='UdHaBsfatxc', title='GCSE Maths - Finding the Equation of a Straight Line From 2 Sets of Coordinates', channel='Cognito', length='6:07',
+          section='3. The Equation from a Point and a Gradient, or Two Points', look=''),
+ ],
 }

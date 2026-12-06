@@ -39,6 +39,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 32 Drawing Linear Graphs | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C3.2/E3.2 (p 20, 43); Core and Extended notes differ (Core: y = mx + c or a table). Article's textbook pg 254-255 is Section 7.5; cited 7.1 and 7.3. Article practice 'line through (1, 3) and (3, -1)' kept for Lesson 35. |
 | 33 Gradient of Linear Graphs | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C3.3/E3.3 (p 20, 43). Core: from a grid only; E adds two points. Textbook Section 7.2 pp 241-242 (matches the article). Article's practice items used (Q1, Q2). |
 | 34 Length and Midpoint | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E3.4 only (p 43). Article's textbook pg 305-309 (Section 8.6 Functions) and 255-259 are wrong; cited Section 4.2 Pythagoras and 7.1 by page. Article's practice items used (P/Q, R/S, midpoints, (2a, 3b)). |
+| 35 Equations of Linear Graphs | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C3.5/E3.5 (p 20, 43); Extended adds ax + by = c (5x + 4y = 8). Article's textbook pg 255-259 is Section 7.6; cited 7.3. Article's practice (2, 5), (4, 11) and y = -3x + 7 used; its parallel-line item moved to Lesson 36. |
 
 ## Quizzes
 | Topic | Status |
