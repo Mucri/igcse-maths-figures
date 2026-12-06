@@ -413,4 +413,13 @@ V = {
      dict(id='ilB39N6WGR0', title='Use Pythagoras to decide if a triangle is right-angled', channel='Toddie', length='4:02',
           section='4. Is the Triangle Right-angled? Exact Answers', look=''),
  ],
+ # L52 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 52: [
+     dict(id='WFH_7n7hpHo', title='Trigonometry - SOH CAH TOA - Sin, Cos, Tan', channel='Cognito', length='8:14',
+          section='1. Sine, Cosine and Tangent', look=''),
+     dict(id='xWpaOmk5k74', title='Trigonometry missing angles - Corbettmaths', channel='corbettmaths', length='7:56',
+          section='3. Finding a Missing Angle and Using Bearings', look=''),
+     dict(id='Sja5rEqmpa4', title='Angles Of Elevation & Depression - Trigonometry - Maths - FuseSchool', channel='FuseSchool - Global Education', length='2:35',
+          section='4. Elevation, Depression and Shortest Distance (Extended)', look=''),
+ ],
 }
