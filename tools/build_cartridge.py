@@ -39,6 +39,23 @@ def build(out, lesson_dir, quiz_dir):
             "<title>%s</title>%s<position>%d</position><new_tab/><indent>%d</indent><link_settings_json>null</link_settings_json></item>"
             % (iid, ctype, escape(title), ("<identifierref>%s</identifierref>" % ref) if ref else "", pos,
                0 if ctype == "ContextModuleSubHeader" else 1))
+    intro = sorted(glob.glob(os.path.join(lesson_dir, "intro-0*.html")))
+    if intro:
+        add_item("Introduction", "ContextModuleSubHeader", None)
+    for src in intro:
+        body = open(src, encoding="utf-8").read()
+        title = page_title(body)
+        slug = os.path.basename(src)[:-5]
+        rid = gid("page", slug)
+        fname = "wiki_content/%s.html" % slug
+        page = ('<html>\n<head>\n<meta http-equiv="Content-Type" content="text/html; charset=utf-8">\n'
+                '<title>%s</title>\n<meta name="identifier" content="%s">\n<meta name="editing_roles" content="teachers">\n'
+                '<meta name="workflow_state" content="active">\n</head>\n<body>\n%s\n</body>\n</html>\n'
+                % (escape(title), rid, body))
+        open(os.path.join(tmp, fname), "w", encoding="utf-8").write(page)
+        resources.append('<resource identifier="%s" type="webcontent" href="%s"><file href="%s"/></resource>' % (rid, fname, fname))
+        add_item(title, "WikiPage", rid)
+        report.append("page  %s %s" % (slug, title))
     for header, lessons, qn in TOPICS:
         if any(os.path.exists(os.path.join(lesson_dir, FILES[n])) for n in lessons):
             add_item(header, "ContextModuleSubHeader", None)

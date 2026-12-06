@@ -106,3 +106,6 @@ Resolved 5 Dec 2026: Brian supplied the textbook. Index of sections, worked-exam
 
 ## Cartridge
 Built 6 Dec 2026: dist/igcse-0580-course.imscc (one module, 9 topic headers, 70 lesson pages, 9 quizzes of 15 questions; `python3 tools/build_cartridge.py dist/igcse-0580-course.imscc out tools/quizzes`). All 183 figure URLs point at files on main. Not yet test-imported into Canvas. Rebuild after any lesson or quiz change.
+
+## Introduction pages (draft)
+- 6 Dec 2026: `tools/intro.py` builds Welcome, Course Overview, Assessment Overview and Syllabus (`out/intro-0*.html`) from Wix articles 001-004 and the 0580 2025-27 syllabus. `build_cartridge.py` puts them under an "Introduction" sub-header before Topic 1. Still to restyle to match the AS Physics intro once Mush sends it.
