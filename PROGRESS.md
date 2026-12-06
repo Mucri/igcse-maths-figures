@@ -47,6 +47,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 40 Scale Drawings | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.3/E4.3 (p 23, 47), same wording. Article's practice items used (field 1:1000, map 1:50 000, 025 and 060 back bearings). Article's textbook pg 168-169 not in the index range; cited 6.2 Scale drawing p 219 and 1.5. |
 | 41 Similarity | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.4/E4.4 (p 23, 47). Article examples used (AB 6, DE 9, BC 8; rectangles 5x3; PQ 4 QR 6 XY 8). Textbook 4.4 pp 147-155. |
 | 42 Symmetry | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.5/E4.5 (p 23, 47). Article examples used (pentagon, rectangle order 2, polygon table); E4.5 solids section added (article had none). Textbook 4.3 pp 144-146. |
+| 43 Angles | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.6/E4.6 (p 23, 48); E adds irregular polygons. Article examples used (90+120+x, 60+y, 70/45 triangle, 90/120/80 quad, octagon, hexagon exterior). Article's textbook pg 156-157 is Section 4.5 Congruence; cited Section 4.1 Fundamental results pp 137-140. |
 
 ## Quizzes
 | Topic | Status |

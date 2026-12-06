@@ -332,4 +332,13 @@ V = {
      dict(id='lE3ORTCRwlA', title='Planes of Symmetry in 3D Shapes - GCSE Maths - Mr Mathematics', channel='Jonathan Robinson', length='3:41',
           section='4. Symmetry of Solids (Extended)', look=''),
  ],
+ # L43 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 43: [
+     dict(id='QEsjIeSnEHU', title='Angles in a Triangle', channel='corbettmaths', length='4:33',
+          section='2. Angles in Triangles and Quadrilaterals', look=''),
+     dict(id='I5auyoXYoX0', title='GCSE Maths - Alternate, Corresponding and Allied Angles - Parallel Lines Angle Rules', channel='Cognito', length='5:35',
+          section='3. Angles and Parallel Lines', look=''),
+     dict(id='gVo8ZrtlSp0', title='Angles in Polygons - Corbettmaths', channel='corbettmaths', length='9:35',
+          section='4. Angles in Polygons', look=''),
+ ],
 }
