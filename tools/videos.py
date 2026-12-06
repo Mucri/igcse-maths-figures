@@ -456,4 +456,101 @@ V = {
      dict(id='JJMZJFWMrpM', title='3D Trigonometry', channel='corbettmaths', length='6:27',
           section='3. Pyramids', look=''),
  ],
+ # L57 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 57: [
+     dict(id='XXjkIY-WdyY', title='Describing Transformations - Reflections, Rotations, Translations and Enlargements', channel='Addvance Maths', length='7:17',
+          section='1. Reflection', look=''),
+     dict(id='ryXKj9W_m14', title='Rotations GCSE / IGCSE Maths - Transformations Explained Step-by-Step', channel='Save My Exams', length='5:17',
+          section='2. Rotation', look=''),
+     dict(id='YvpJN-h3bu0', title='Enlargements with Negative Scale Factors - Corbettmaths', channel='corbettmaths', length='5:12',
+          section='3. Enlargement', look=''),
+ ],
+ # L58 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 58: [
+     dict(id='h02d922Q5wk', title='Column Vectors - Corbettmaths', channel='corbettmaths', length='8:18',
+          section='1. Writing Vectors', look=''),
+     dict(id='ELF82elCfwU', title='Addition and Subtraction of Column Vectors', channel='Jonathan Robinson', length='5:54',
+          section='2. Adding and Subtracting Vectors', look=''),
+     dict(id='nbFEKrhpsXg', title='How to multiply vectors by a scalar', channel='Gert Jan van der Marel', length='2:11',
+          section='3. Multiplying by a Scalar', look=''),
+ ],
+ # L59 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 59: [
+     dict(id='KNCcRlJNqKY', title='How to: Find the Magnitude of a Vector', channel='Mr Wright IGCSE Maths', length='3:29',
+          section='1. The Magnitude Formula', look=''),
+     dict(id='mGcZGiUn39k', title='Magnitude of a Vector', channel="Mario's Math Tutoring", length='2:00',
+          section='2. The Length of a Line Segment', look=''),
+ ],
+ # L60 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 60: [
+     dict(id='E9ctEdSmqIE', title='Parallel Vectors and Collinearity', channel='Shifting Grades Online School', length='4:25',
+          section='3. Parallel Vectors and Collinear Points', look=''),
+     dict(id='E_sA9kcUh4o', title='Ratios in Vectors', channel='Jacob Sichamba Online Math', length='4:05',
+          section='4. Ratio and Similarity Problems', look=''),
+     dict(id='Rpl9fhdDUmQ', title='Vectors: Finding a Ratio Constant', channel='The Online Maths Tutor', length='6:19',
+          section='4. Ratio and Similarity Problems', look=''),
+ ],
+ # L61 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 61: [
+     dict(id='YTWM4aOqVwM', title='Probability: The Basics Explained with Examples', channel='Ace Tutors', length='4:00',
+          section='2. Probability of a Single Event', look=''),
+     dict(id='-RevYzm2PNk', title='The Probability Scale', channel='Maths Genie', length='3:08',
+          section='1. The Probability Scale', look=''),
+     dict(id='_OJNHmGiYP8', title='Venn Diagrams: Calculating Probabilities including intersections, unions and complements', channel='Joel Speranza Math', length='6:41',
+          section='4. Using a Venn Diagram', look=''),
+ ],
+ # L62 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 62: [
+     dict(id='MS6lnCTgTSw', title='Relative Frequency - Corbettmaths', channel='corbettmaths', length='7:54',
+          section='1. Relative Frequency', look=''),
+     dict(id='XUluwstX4gI', title='Relative Frequency - GCSE Maths', channel='GCSE Maths Rocket', length='4:28',
+          section='2. Fair, Biased and Random', look=''),
+     dict(id='qFvNUc1vj24', title='How to Calculate Expected Frequency (With Examples)', channel='Mr. McLean Math', length='4:24',
+          section='3. Expected Frequency', look=''),
+ ],
+ # L63 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 63: [
+     dict(id='Xqno7W0OUtE', title='Sample Space Diagrams - Corbettmaths', channel='corbettmaths', length='4:14',
+          section='1. Sample Space Diagrams', look=''),
+     dict(id='kNOrDWm15bY', title='Tree Diagrams - Corbettmaths', channel='corbettmaths', length='7:45',
+          section='3. Tree Diagrams With Replacement', look=''),
+     dict(id='wDp8Uh69nrk', title='Tree Diagrams without Replacement', channel='F Hughes', length='3:57',
+          section='4. Without Replacement (Extended)', look=''),
+ ],
+ # L64 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 64: [
+     dict(id='xhFDlmQUAZo', title='Conditional Probability - Corbettmaths', channel='corbettmaths', length='9:10',
+          section='1. Conditional Probability From a Venn Diagram', look=''),
+     dict(id='-bijcTgRVBQ', title='Two way tables and conditional probability', channel='Joel Speranza Math', length='5:55',
+          section='2. Conditional Probability From a Table', look=''),
+     dict(id='FcKAC9SGbK0', title='Probability Tree Diagrams: removing items without replacement', channel='Oxford Mathematics Education', length='3:19',
+          section='3. Conditional Probability From a Tree Diagram', look=''),
+ ],
+ # L65 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 65: [
+     dict(id='U785Y-QI-K8', title='Two Way Tables - Corbettmaths', channel='corbettmaths', length='3:42',
+          section='2. Two-Way Tables', look=''),
+     dict(id='fKk4fUoMssE', title='Comparing data with mean, median and range', channel='Maths Doctor', length='3:01',
+          section='3. Reading and Comparing Data', look=''),
+     dict(id='E91bGT9BjYk', title='How to spot a misleading graph - Lea Gaslowitz', channel='TED-Ed', length='4:10',
+          section='4. Limits on Conclusions', look=''),
+ ],
+ # L66 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 66: [
+     dict(id='zGbCFis_XpI', title='Means from Frequency Tables - Corbettmaths', channel='corbettmaths', length='3:29',
+          section='2. Averages From a Frequency Table', look=''),
+     dict(id='WYJBdAPyFmg', title='Quartiles from a List - Corbettmaths', channel='corbettmaths', length='9:41',
+          section='3. Quartiles and Interquartile Range (Extended)', look=''),
+     dict(id='KwpcKCX51ro', title='Estimated Means from Grouped Data - Corbettmaths', channel='corbettmaths', length='4:10',
+          section='4. Grouped Data (Extended)', look=''),
+ ],
+ # L67 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 67: [
+     dict(id='EWUHQ4sXD1I', title='Composite Bar Charts - Corbettmaths', channel='corbettmaths', length='5:58',
+          section='1. Bar Charts', look=''),
+     dict(id='omOjbDcEVhI', title='Drawing Pie Charts - Corbettmaths', channel='corbettmaths', length='3:41',
+          section='2. Pie Charts', look=''),
+     dict(id='j9PL-nrE6iM', title='Drawing Stem and Leaf Diagrams - Corbettmaths', channel='corbettmaths', length='6:01',
+          section='4. Stem-and-Leaf Diagrams and Frequency Distributions', look=''),
+ ],
 }
