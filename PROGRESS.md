@@ -40,6 +40,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 33 Gradient of Linear Graphs | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C3.3/E3.3 (p 20, 43). Core: from a grid only; E adds two points. Textbook Section 7.2 pp 241-242 (matches the article). Article's practice items used (Q1, Q2). |
 | 34 Length and Midpoint | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E3.4 only (p 43). Article's textbook pg 305-309 (Section 8.6 Functions) and 255-259 are wrong; cited Section 4.2 Pythagoras and 7.1 by page. Article's practice items used (P/Q, R/S, midpoints, (2a, 3b)). |
 | 35 Equations of Linear Graphs | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C3.5/E3.5 (p 20, 43); Extended adds ax + by = c (5x + 4y = 8). Article's textbook pg 255-259 is Section 7.6; cited 7.3. Article's practice (2, 5), (4, 11) and y = -3x + 7 used; its parallel-line item moved to Lesson 36. |
+| 36 Parallel Lines | done 6 Dec 2026 | 2 checked 6 Dec (Chrome) | C3.6/E3.6 (p 20, 44), same wording. Article's parallel-line practice (parallel to y = 2x - 1 through (3, 5)) gives the same line, since (3, 5) is on it; lesson uses (3, 8) and explains. Textbook Section 7.3 cited. |
 
 ## Quizzes
 | Topic | Status |

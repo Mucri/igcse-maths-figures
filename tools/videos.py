@@ -273,4 +273,11 @@ V = {
      dict(id='UdHaBsfatxc', title='GCSE Maths - Finding the Equation of a Straight Line From 2 Sets of Coordinates', channel='Cognito', length='6:07',
           section='3. The Equation from a Point and a Gradient, or Two Points', look=''),
  ],
+ # L36 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 36: [
+     dict(id='0SD0z2VMS7M', title='GCSE Maths - Parallel Lines', channel='Cognito', length='5:04',
+          section='2. The Equation of a Parallel Line Through a Point', look=''),
+     dict(id='DWyaGrTA884', title='Linear graphs and parallel lines - Corbettmaths', channel='corbettmaths', length='5:16',
+          section='1. Parallel Lines Have Equal Gradients', look=''),
+ ],
 }
