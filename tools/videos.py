@@ -377,4 +377,13 @@ V = {
      dict(id='jWX9KNToIcA', title='Area of a Trapezium - Corbettmaths', channel='corbettmaths', length='3:50',
           section='3. Area of Parallelograms and Trapeziums', look=''),
  ],
+ # L48 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 48: [
+     dict(id='X3ZyTM78ygk', title='GCSE Maths - How to find the Area and Circumference of a Circle (Circles Part 1)', channel='Cognito', length='5:12',
+          section='1. Circumference of a Circle', look=''),
+     dict(id='Of8p1SfOcR0', title='Area of a Circle - Corbettmaths', channel='corbettmaths', length='4:18',
+          section='2. Area of a Circle', look=''),
+     dict(id='jmFw7xZNZ_I', title='Area of a Sector - Corbettmaths', channel='corbettmaths', length='8:09',
+          section='3. Arc Length and Sector Area', look=''),
+ ],
 }
