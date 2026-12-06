@@ -15,7 +15,7 @@ obj = objectives([dict(
           ("Recognise, describe and draw translations by a column vector.", "")],
     ext=[("Reflection in any straight line; rotation about any centre through multiples of 90°.", "Questions may involve combinations of transformations."),
          ("Enlargement by a negative scale factor.", "Positive, fractional and negative scale factors may be used.")])],
-    p("You need Lesson 25 (coordinates and straight-line graphs such as x = 2, y = −1 and y = x) and Lesson 41 (similar shapes and scale factors). You should also know:") +
+    p("You need Lesson 31 (coordinates), Lesson 32 (straight-line graphs such as x = 2, y = −1 and y = x) and Lesson 41 (similar shapes and scale factors). You should also know:") +
     ul(["the meaning of clockwise and anticlockwise", "how to plot and read coordinates in all four quadrants"]))
 
 intro = card(h2("Introduction") +

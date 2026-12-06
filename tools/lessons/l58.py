@@ -16,7 +16,7 @@ obj = objectives([dict(
          ("Add and subtract vectors.", ""),
          ("Multiply a vector by a scalar.", "")],
     extra_note="C7.2 is Extended content only.")],
-    p("You need Lesson 57 (translations and column vectors) and Lesson 1 (directed numbers). You should also know:") +
+    p("You need Lesson 57 (translations and column vectors) and Lesson 6 (the four operations with negative numbers). You should also know:") +
     ul(["how to read coordinates and count squares on a grid", "how to add, subtract and multiply negative numbers"]))
 
 intro = card(h2("Introduction") +
