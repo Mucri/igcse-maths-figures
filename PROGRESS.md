@@ -22,6 +22,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 15 Time and Money | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | Merged C1.15 + C1.16 (syllabus p 16, 36). Neither saved article has a video. Timetable times use non-breaking spaces so they do not wrap at 375 px. |
 | 16 Exponential Growth and Decay | done 5 Dec 2026 | 2 checked 5 Dec (Chrome) | E1.17 only (syllabus p 36). The saved article is short; lesson built from its text (linear vs exponential table, paper folding, car depreciation, bubbles) plus syllabus. Paper-folding numbers checked (14 folds > 1 m, 42 folds > Earth-Moon distance, from 0.1 mm). |
 | 17 Surds | done 6 Dec 2026 | pending (backlog) | E1.18 only (syllabus p 36). Key Terms for Topic 1. Textbook Section 1.2 pp 9-10 cited by page only. Saved article video placeholder with no captured link. |
+| 18 Introduction to Algebra | done 6 Dec 2026 | pending (backlog) | C2.1/E2.1 (p 17, 37). Textbook Sections 2.3 and 2.2 (article's pg 55 not used). |
 
 ## Quizzes
 | Topic | Status |
