@@ -43,6 +43,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 36 Parallel Lines | done 6 Dec 2026 | 2 checked 6 Dec (Chrome) | C3.6/E3.6 (p 20, 44), same wording. Article's parallel-line practice (parallel to y = 2x - 1 through (3, 5)) gives the same line, since (3, 5) is on it; lesson uses (3, 8) and explains. Textbook Section 7.3 cited. |
 | 37 Perpendicular Lines | done 6 Dec 2026 | 2 checked 6 Dec (Chrome) | E3.7 only (p 44). Key Terms for Topic 3. Corrected article: perpendicular bisector of (-3, 8), (9, -2) is y = 6/5 x - 3/5 (6x - 5y = 3), not y = 6/5 x - 9/5. Textbook Sections 7.3 and 4.1 cited by page. |
 | 38 Geometrical Terms | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.1/E4.1 (p 21-22, 45-46); E adds plane, perpendicular bisector, hemisphere, frustum, major/minor arc. Corrected article: clock hands at 3:00 make a right angle (not acute); at 8:00 the angle is 120 (obtuse) or 240 (reflex). Textbook 4.1 and 4.8. |
+| 39 Geometrical Constructions | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.2/E4.2 (p 22, 47), same wording. Article practice items used (5-6-7 triangle, 4 cm equilateral, cube 2 cm, cuboid 2x3x4, 3x4x5 net). Textbook 4.7 and 4.8 (article's pg 166-167 match). |
 
 ## Quizzes
 | Topic | Status |

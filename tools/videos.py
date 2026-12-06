@@ -296,4 +296,13 @@ V = {
      dict(id='FcOU6DF876M', title='Parts of the Circle - Corbettmaths', channel='corbettmaths', length='2:49',
           section='4. The Vocabulary of a Circle', look=''),
  ],
+ # L39 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 39: [
+     dict(id='N8TGOMH5Y50', title='How to Use a Protractor to Measure an Angle', channel='Math with Mr. J', length='4:59',
+          section='1. Measuring and Drawing Lines and Angles', look=''),
+     dict(id='o13HKzmYSUA', title='Constructing sss triangles - Corbettmaths', channel='corbettmaths', length='3:08',
+          section='2. Constructing a Triangle from Three Sides', look=''),
+     dict(id='cnySNeoPx50', title='Nets - Corbettmaths', channel='corbettmaths', length='9:49',
+          section='3. Nets of Solids', look=''),
+ ],
 }
