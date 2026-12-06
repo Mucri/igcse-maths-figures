@@ -305,4 +305,13 @@ V = {
      dict(id='cnySNeoPx50', title='Nets - Corbettmaths', channel='corbettmaths', length='9:49',
           section='3. Nets of Solids', look=''),
  ],
+ # L40 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 40: [
+     dict(id='6XpBX-7cDPE', title='GCSE Maths - Using Scales on Maps and Scale Diagrams', channel='Cognito', length='8:45',
+          section='1. Scales and Scale Drawings', look=''),
+     dict(id='2PZ41oDEZ_Q', title='Maps and Scales - Corbettmaths', channel='corbettmaths', length='5:50',
+          section='2. Maps', look=''),
+     dict(id='pm8i-thxvCo', title='GCSE Maths - What are Bearings?', channel='Cognito', length='5:28',
+          section='3. Three-Figure Bearings', look=''),
+ ],
 }
