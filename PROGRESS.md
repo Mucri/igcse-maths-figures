@@ -27,6 +27,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 20 Algebraic Fractions | done 6 Dec 2026 | pending (backlog) | E2.3 only (p 37). Corrected article: 1/(x - 2) + (x + 1)/(x - 3) = (x² - 5)/((x - 2)(x - 3)) (article had x² - 4 and a wrong simplification); syllabus 3a/4 × 9a/10 = 27a²/40 and ÷ = 5/6 (article misread as powers); garbled practice item rewritten as 2x/3 - 3(x - 5)/2. |
 | 21 Indices II | done 6 Dec 2026 | pending (backlog) | C2.4/E2.4 (p 17, 38). Textbook Section 5.4. Saved article has a video placeholder, no captured link. |
 | 22 Equations | done 6 Dec 2026 | pending (backlog) | C2.5/E2.5 (p 17, 38). Long lesson (12 worked examples) covering all of C/E2.5. Textbook Sections 2.5-2.8, 2.10-2.12, 5.2. |
+| 23 Inequalities | done 6 Dec 2026 | pending (backlog) | C2.6/E2.6 (p 18, 39). Corrected article answer key: -5 < m <= 3 needs a closed circle at 3. Saved article video placeholder, no link. |
 
 ## Quizzes
 | Topic | Status |
