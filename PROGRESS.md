@@ -60,6 +60,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 53 Exact Trigonometric Values | done 6 Dec 2026 | 2 checked 6 Dec (Chrome) | E6.3 only (p 51). Article examples used (sin 60 + cos 30, tan theta = root 3). Article's textbook pg 222-225 is mainly 6.4 any angle; cited 6.4 pp 222-224 and 1.2 surds. 2 videos (no third short one on the 1-root3-2 triangles found). |
 | 54 Trigonometric Functions | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E6.4 only (p 51). Syllabus example read as sin x = root3/2 (radical drawn as a graphic in the PDF). Article examples used (sin x = 2/3, 2cos x + 1 = 0, tan x = -root3, 3sin x - 1 = 0). Article's 'general solution' practice is beyond the syllabus; replaced with 0-360. Textbook 6.4 pp 222-224 (article pg 225-230 is the sine and cosine rules). |
 | 55 Non-right-angled Triangles | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E6.5 only (p 52). Corrected article: b = 8 sin 60/sin 40 = 10.8 (not 10.2); c^2 = 55.9, c = 7.48 (not 54.9, 7.4). Article practice used; XYZ (x 7, y 4, Y 35) has no triangle. Textbook 6.5 pp 225-226 and 6.6 pp 227-230 (article pg 220-222 is 3D problems). |
+| 56 Pythagoras' Theorem and Trigonometry in 3D | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E6.6 only (p 52). Key Terms for Topic 6. Corrected article: angle of a pyramid's sloping edge uses half the base DIAGONAL (3 root2), not half the side (43.3 deg). Article examples and practice used. Textbook 6.3 pp 220-221. |
 
 ## Quizzes
 | Topic | Status |

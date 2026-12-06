@@ -447,4 +447,13 @@ V = {
      dict(id='S1oDtGHC2iA', title='Ambiguous Case Law of Sines', channel="Mario's Math Tutoring", length='5:12',
           section='4. The Ambiguous Case', look=''),
  ],
+ # L56 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 56: [
+     dict(id='Fk0Z-ArGMxE', title='3D Pythagoras - Corbettmaths', channel='corbettmaths', length='9:13',
+          section='1. Lengths in a Cuboid', look=''),
+     dict(id='wtpwM2y86So', title='Finding the Angle between a Line and a Plane', channel='ExamSolutions', length='6:47',
+          section='2. The Angle Between a Line and a Plane', look=''),
+     dict(id='JJMZJFWMrpM', title='3D Trigonometry', channel='corbettmaths', length='6:27',
+          section='3. Pyramids', look=''),
+ ],
 }
