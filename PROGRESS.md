@@ -108,4 +108,5 @@ Resolved 5 Dec 2026: Brian supplied the textbook. Index of sections, worked-exam
 Built 6 Dec 2026: dist/igcse-0580-course.imscc (one module, 9 topic headers, 70 lesson pages, 9 quizzes of 15 questions; `python3 tools/build_cartridge.py dist/igcse-0580-course.imscc out tools/quizzes`). All 183 figure URLs point at files on main. Not yet test-imported into Canvas. Rebuild after any lesson or quiz change.
 
 ## Introduction module
-- 6 Dec 2026: `tools/intro.py` builds the four intro pages to match the AS Physics (9702) cartridge: Welcome!, Course Structure and Content Overview, Syllabus, Assessment overview (same layout, colours and section pattern; facts from the 0580 2025-27 syllabus). `build_cartridge.py` puts them in their own INTRODUCTION module before the course module.
+- 6 Dec 2026: `tools/intro.py` builds the four intro pages to match the AS Physics (9702) cartridge: Welcome!, Course Structure and Content Overview, Syllabus, Assessment overview (same layout, colours and section pattern; facts from the 0580 2025-27 syllabus). `build_cartridge.py` puts them in their own INTRODUCTION module.
+- 6 Dec 2026: cartridge now laid out like AS Physics: INTRODUCTION, then one module per topic ("1 Number" ... "9 Statistics"), each with its lessons and then its topic quiz. No week sub-headers (Mush: leave the weeks). 10 modules, 74 pages, 9 quizzes.
