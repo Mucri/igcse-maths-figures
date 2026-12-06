@@ -278,3 +278,9 @@ def bookrefs(items):
         if it.get("exercise"): bits.append("Extra practice: <strong>%s</strong>" % it["exercise"])
         out.append(". ".join(bits) + ".")
     return "<br>".join(out)
+
+def colvec(x, y):
+    """Column vector (x over y) between rounded brackets, inline in text."""
+    return ('<span style="display:inline-block;vertical-align:middle;text-align:center;line-height:1.15;'
+            'border-left:2px solid #1A202C;border-right:2px solid #1A202C;border-radius:7px;padding:1px 6px;margin:0 3px;">'
+            '%s<br>%s</span>' % (x, y))
