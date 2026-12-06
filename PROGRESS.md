@@ -57,6 +57,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 1 Number | done 6 Dec 2026: tools/quizzes/igcse-quiz01-number-source.md, 15 questions (8 MC, 7 numerical), answers checked in Python, converts with text2qti. 17 lessons in 15 questions, so L1+L2 and L3+L14 share questions. |
 | 2 Algebra and Graphs | done 6 Dec 2026: tools/quizzes/igcse-quiz02-algebra-and-graphs-source.md, 15 questions (9 MC, 6 numerical), checked in Python, converts. L19 and L22 have two questions each. |
 | 3 Coordinate Geometry | done 6 Dec 2026: tools/quizzes/igcse-quiz03-coordinate-geometry-source.md, 15 questions (8 MC, 7 numerical), answers checked in Python, converts with text2qti. Lessons 31-33 and 37 have 2 questions each, L34 and L35 have 3, L36 has 1. |
+| 4 Geometry | done 6 Dec 2026: tools/quizzes/igcse-quiz04-geometry-source.md, 15 questions (5 MC, 10 numerical), answers checked in Python, converts with text2qti. L40 and L41 have 3 questions each, L38, L42, L43, L44 have 2, L39 and L45 have 1 (Q8, Q14, Q15 marked Extended). |
 
 ## Video check backlog
 Cleared 5 Dec 2026 (evening) from Brian's interactive session using Chrome: videos for Lessons 2-11 checked (all 10:00 or shorter, embeddable) and added to tools/videos.py; lessons re-rendered. From 6 Dec 2026 (Mush): always check YouTube for every lesson before it is pushed, using Chrome. If YouTube is unreachable, leave the gap here and it will be cleared the same way.
