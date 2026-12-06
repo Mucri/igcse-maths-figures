@@ -25,6 +25,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 18 Introduction to Algebra | done 6 Dec 2026 | pending (backlog) | C2.1/E2.1 (p 17, 37). Textbook Sections 2.3 and 2.2 (article's pg 55 not used). |
 | 19 Algebraic Manipulation | done 6 Dec 2026 | pending (backlog) | C2.2/E2.2 (p 17, 37). Article's textbook pg 9-10 was a copy slip (used Sections 2.4, 2.9, 2.10). Corrected several article 'factorise' answers that were not fully factorised, e.g. 5a² - 20a + 15 = 5(a - 1)(a - 3). |
 | 20 Algebraic Fractions | done 6 Dec 2026 | pending (backlog) | E2.3 only (p 37). Corrected article: 1/(x - 2) + (x + 1)/(x - 3) = (x² - 5)/((x - 2)(x - 3)) (article had x² - 4 and a wrong simplification); syllabus 3a/4 × 9a/10 = 27a²/40 and ÷ = 5/6 (article misread as powers); garbled practice item rewritten as 2x/3 - 3(x - 5)/2. |
+| 21 Indices II | done 6 Dec 2026 | pending (backlog) | C2.4/E2.4 (p 17, 38). Textbook Section 5.4. Saved article has a video placeholder, no captured link. |
 
 ## Quizzes
 | Topic | Status |
