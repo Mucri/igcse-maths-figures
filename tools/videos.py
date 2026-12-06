@@ -106,4 +106,13 @@ V = {
      dict(id='oST-qv5TEdE', title='The Maths Prof: Exponential Growth & Decay IGCSE GCSE Exam Questions', channel='The Maths Prof', length='8:02',
           section='2. Exponential Decay and Depreciation', look='Exam-style questions worked through.'),
  ],
+ # L32 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 32: [
+     dict(id='VM3i6-gvKSA', title='GCSE Maths - How to Plot a Straight Line Using a Table of Coordinates', channel='Cognito', length='6:44',
+          section='1. Using a Table of Values', look=''),
+     dict(id='nUk47WSiS30', title='GCSE Maths - What on Earth is y = mx + c', channel='Cognito', length='4:53',
+          section='2. The Gradient-Intercept Method: y = mx + c', look='What m and c tell you about a line.'),
+     dict(id='mhO_ANLBKXo', title='GCSE Maths - Plotting a Line by Finding Where it Crosses the Axes', channel='Cognito', length='3:47',
+          section='3. Lines in Other Forms', look='The cover-up method for equations like 3x + 2y = 6.'),
+ ],
 }
