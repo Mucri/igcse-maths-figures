@@ -48,6 +48,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 41 Similarity | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.4/E4.4 (p 23, 47). Article examples used (AB 6, DE 9, BC 8; rectangles 5x3; PQ 4 QR 6 XY 8). Textbook 4.4 pp 147-155. |
 | 42 Symmetry | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.5/E4.5 (p 23, 47). Article examples used (pentagon, rectangle order 2, polygon table); E4.5 solids section added (article had none). Textbook 4.3 pp 144-146. |
 | 43 Angles | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.6/E4.6 (p 23, 48); E adds irregular polygons. Article examples used (90+120+x, 60+y, 70/45 triangle, 90/120/80 quad, octagon, hexagon exterior). Article's textbook pg 156-157 is Section 4.5 Congruence; cited Section 4.1 Fundamental results pp 137-140. |
+| 44 Circle Theorems I | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C4.7/E4.7 (p 24, 48). Article examples used (diameter 10 cm, AOB 120). Article practice 'angle OPA is 30 degrees' contradicts tangent-radius 90; replaced with angle OTP = 30. Textbook 4.6 pp 158-165. |
 
 ## Quizzes
 | Topic | Status |

@@ -341,4 +341,13 @@ V = {
      dict(id='gVo8ZrtlSp0', title='Angles in Polygons - Corbettmaths', channel='corbettmaths', length='9:35',
           section='4. Angles in Polygons', look=''),
  ],
+ # L44 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 44: [
+     dict(id='vgMSLsos7Ew', title='Circle Theorems - Corbettmaths', channel='corbettmaths', length='3:45',
+          section='1. The Angle in a Semicircle', look=''),
+     dict(id='rjioK-3ehPw', title='Circle theorems - tangent and radius meet at 90 degrees', channel='GraphicMaths', length='4:16',
+          section='2. Tangent and Radius', look=''),
+     dict(id='LpUa3fwXl0U', title='Circle Theorems for IGCSE/GCSE Maths Explained (with examples)', channel='Save My Exams', length='9:53',
+          section='4. Cyclic Quadrilaterals and the Alternate Segment Theorem (Extended)', look=''),
+ ],
 }
