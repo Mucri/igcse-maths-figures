@@ -62,6 +62,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 55 Non-right-angled Triangles | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E6.5 only (p 52). Corrected article: b = 8 sin 60/sin 40 = 10.8 (not 10.2); c^2 = 55.9, c = 7.48 (not 54.9, 7.4). Article practice used; XYZ (x 7, y 4, Y 35) has no triangle. Textbook 6.5 pp 225-226 and 6.6 pp 227-230 (article pg 220-222 is 3D problems). |
 | 56 Pythagoras' Theorem and Trigonometry in 3D | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E6.6 only (p 52). Key Terms for Topic 6. Corrected article: angle of a pyramid's sloping edge uses half the base DIAGONAL (3 root2), not half the side (43.3 deg). Article examples and practice used. Textbook 6.3 pp 220-221. |
 | 57 Transformations | done 6 Dec 2026 | pending (backlog) | C7.1 p 28, E7.1 p 53. Added colvec() to builder.py for column vectors. Textbook 8.7 pp 310-319 and 8.8 pp 320-323. Article practice items say 'the given shape' but no shapes are given, and two translation items have the vector missing; replaced with self-contained items. Videos pending: Chrome disconnected, to be added by this thread. |
+| 58 Vectors in Two Dimensions | done 6 Dec 2026 | pending (backlog) | E7.2 only (p 53). Textbook 8.3 pp 289-294 and 8.4 pp 295-298. Article lists '(x, y)' as a 'component form' of a vector; Cambridge uses column vectors and (x, y) is a point, so the lesson uses column vectors only. Videos pending: Chrome disconnected, to be added by this thread. |
 
 ## Quizzes
 | Topic | Status |
