@@ -562,4 +562,11 @@ V = {
      dict(id='6Oyc61dlnTI', title='How to draw a line of best fit (and avoid the most common mistakes)', channel='Mr Doey', length='4:40',
           section='3. The Line of Best Fit', look=''),
  ],
+ # L69 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 69: [
+     dict(id='FCnqp-Z9FC4', title='Drawing Cumulative Frequency Graphs - Corbettmaths', channel='corbettmaths', length='4:47',
+          section='2. Drawing the Diagram', look=''),
+     dict(id='DwM6MrGq1h4', title='Reading Cumulative Frequency Graphs - Corbettmaths', channel='corbettmaths', length='4:11',
+          section='3. Median, Quartiles and IQR', look=''),
+ ],
 }

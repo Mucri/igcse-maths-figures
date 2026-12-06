@@ -103,5 +103,5 @@ res = resources(book, "C9.5/E9.5", "31 (Core) and 56 (Extended)")
 
 parts = [obj, intro, s1, s2, s3, s4, vids, mis, apps, summ, prac, res, end_badge(N),
          coming_next("Lesson 69: Cumulative Frequency Diagrams",
-                     "Next (Extended) you will draw cumulative frequency curves and box-and-whisker plots, and read off the median and quartiles.")]
+                     "Next (Extended) you will draw cumulative frequency curves and read off the median, quartiles and percentiles.")]
 HTML = lesson(N, "Scatter Diagrams", "Topic 9: Statistics &middot; Lesson 68", parts)

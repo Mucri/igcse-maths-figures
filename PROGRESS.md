@@ -73,6 +73,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 66 Averages and Measures of Spread | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C9.3 p 30, E9.3 p 55. Textbook 9.2 pp 344-348. Article error: frequency-table example gives the mean as 2.54, but the total is 36 over 13 values, so the mean is 2.77. Article has no Extended content (quartiles, IQR, grouped mean, modal class); added. |
 | 67 Statistical Charts and Diagrams | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C9.4/E9.4 (p 30 and p 55, same wording). Textbook 9.1 pp 332-343. Article: no errors found (several practice items have no data, e.g. 'given data on sunny, cloudy and rainy days'; replaced with complete items). |
 | 68 Scatter Diagrams | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C9.5 p 31, E9.5 p 56 (same wording). Textbook 9.3 pp 349-353. Article: no errors found (practice items have no data; replaced). |
+| 69 Cumulative Frequency Diagrams | done 6 Dec 2026 | 2 checked 6 Dec (Chrome) | E9.6 only (p 56). Textbook 9.5 pp 356-359. Article errors: uses (N + 1)/2 and (N + 1)/4 for the median and quartiles on a cumulative frequency curve but P/100 x N for percentiles (Cambridge mark schemes read at n/2, n/4, 3n/4); the practice section is unfilled placeholders ('[Provide a set of data ...]'). Also fixed the L68 'coming next' text (box plots are not in E9.6). |
 
 ## Quizzes
 | Topic | Status |
