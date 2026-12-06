@@ -350,4 +350,13 @@ V = {
      dict(id='LpUa3fwXl0U', title='Circle Theorems for IGCSE/GCSE Maths Explained (with examples)', channel='Save My Exams', length='9:53',
           section='4. Cyclic Quadrilaterals and the Alternate Segment Theorem (Extended)', look=''),
  ],
+ # L45 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 45: [
+     dict(id='IVsJ_1Kz8NI', title='CIRCLE THEOREM - Perpendicular bisector of chord', channel='Amazing Maths', length='3:45',
+          section='2. The Perpendicular Bisector of a Chord', look=''),
+     dict(id='c-dssgzIuBk', title='Circle Theorems: Using Tangents From A Point To A Circle (Grade 6) - OnMaths GCSE Maths Revision', channel='onmaths', length='3:05',
+          section='3. Tangents from an External Point', look=''),
+     dict(id='XUus6-9E9sQ', title='Everything About Circle Theorems - In 3 minutes!', channel='EasiAsPi', length='4:11',
+          section='4. Problems Using Several Circle Properties', look=''),
+ ],
 }
