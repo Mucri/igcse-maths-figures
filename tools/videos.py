@@ -553,4 +553,13 @@ V = {
      dict(id='j9PL-nrE6iM', title='Drawing Stem and Leaf Diagrams - Corbettmaths', channel='corbettmaths', length='6:01',
           section='4. Stem-and-Leaf Diagrams and Frequency Distributions', look=''),
  ],
+ # L68 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 68: [
+     dict(id='VUaOCgJTPjI', title='Scatter Graphs - Corbettmaths', channel='corbettmaths', length='7:47',
+          section='1. Drawing a Scatter Diagram', look=''),
+     dict(id='hlGrp8X3XyY', title='Scatter Graphs Correlation - Corbettmaths', channel='corbettmaths', length='2:03',
+          section='2. Correlation', look=''),
+     dict(id='6Oyc61dlnTI', title='How to draw a line of best fit (and avoid the most common mistakes)', channel='Mr Doey', length='4:40',
+          section='3. The Line of Best Fit', look=''),
+ ],
 }
