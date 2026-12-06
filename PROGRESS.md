@@ -57,6 +57,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 50 Compound Shapes and Parts of Shapes | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C5.5/E5.5 (p 26, 50); E example adds the frustum. Key Terms for Topic 5. Article practice: cube side 5 with hemisphere radius 5 cannot fit (used radius 2.5); 'top half of the cone' read as the small cone 5 cm high. Textbook 3.1, 3.3, 3.5, 3.6. |
 | 51 Pythagoras' Theorem | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C6.1/E6.1 (p 27, 51), same wording. Article examples and practice used (3-4-5, 10/6, ladder, field 80x60, ship 12/5). Textbook 4.2 pp 141-143. |
 | 52 Right-angled Triangles | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C6.2/E6.2 (p 27, 51); E adds shortest distance and elevation/depression. Article examples and practice used (30 deg hyp 10, tan B 8/6, ladder 60 deg, 45 deg hyp 12, tree 15 m, ship 10/8). Textbook 6.1 pp 208-218. |
+| 53 Exact Trigonometric Values | done 6 Dec 2026 | 2 checked 6 Dec (Chrome) | E6.3 only (p 51). Article examples used (sin 60 + cos 30, tan theta = root 3). Article's textbook pg 222-225 is mainly 6.4 any angle; cited 6.4 pp 222-224 and 1.2 surds. 2 videos (no third short one on the 1-root3-2 triangles found). |
 
 ## Quizzes
 | Topic | Status |

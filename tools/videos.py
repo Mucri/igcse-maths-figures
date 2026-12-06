@@ -422,4 +422,11 @@ V = {
      dict(id='Sja5rEqmpa4', title='Angles Of Elevation & Depression - Trigonometry - Maths - FuseSchool', channel='FuseSchool - Global Education', length='2:35',
           section='4. Elevation, Depression and Shortest Distance (Extended)', look=''),
  ],
+ # L53 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 53: [
+     dict(id='UjgOR07zOzY', title='Exact trigonometric values - Corbettmaths', channel='corbettmaths', length='5:03',
+          section='2. The Table of Exact Values', look=''),
+     dict(id='PF2nmCVSUEs', title='Exact Trig Values - Hand Trick - Trigonometry - Maths - FuseSchool', channel='FuseSchool - Global Education', length='4:07',
+          section='2. The Table of Exact Values', look=''),
+ ],
 }
