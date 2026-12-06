@@ -404,4 +404,13 @@ V = {
      dict(id='j06P-oKn094', title='How to Find the Volume of a Frustum', channel='Cognito', length='3:51',
           section='4. Parts of Solids: Hemispheres and Frustums', look=''),
  ],
+ # L51 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 51: [
+     dict(id='CnHgqfBSgco', title="GCSE Maths - Pythagoras' Theorem And How To Use It", channel='Cognito', length='6:31',
+          section="1. Pythagoras' Theorem: Finding the Hypotenuse", look=''),
+     dict(id='7mbN6HntdkE', title='Pythagoras - Rectangles and Isosceles Triangles', channel='corbettmaths', length='6:29',
+          section='3. Solving Problems', look=''),
+     dict(id='ilB39N6WGR0', title='Use Pythagoras to decide if a triangle is right-angled', channel='Toddie', length='4:02',
+          section='4. Is the Triangle Right-angled? Exact Answers', look=''),
+ ],
 }

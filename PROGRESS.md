@@ -55,6 +55,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 48 Circles, Arcs and Sectors | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C5.3/E5.3 (p 25, 49); Core sector angles are factors of 360, Extended adds major sectors. Article examples and practice used (r 8, r 6 60 deg, arc 5pi r 10). Textbook 3.2 pp 108-111 and 3.3 pp 112-114 (article pg 108-118). |
 | 49 Surface Area and Volume | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C5.4/E5.4 (p 25, 49), same wording. Article examples and practice used. Article's cylindrical-sector practice gives no sector angle; used 90 deg. Textbook 3.5 pp 118-124 and 3.6 pp 125-127. |
 | 50 Compound Shapes and Parts of Shapes | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C5.5/E5.5 (p 26, 50); E example adds the frustum. Key Terms for Topic 5. Article practice: cube side 5 with hemisphere radius 5 cannot fit (used radius 2.5); 'top half of the cone' read as the small cone 5 cm high. Textbook 3.1, 3.3, 3.5, 3.6. |
+| 51 Pythagoras' Theorem | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C6.1/E6.1 (p 27, 51), same wording. Article examples and practice used (3-4-5, 10/6, ladder, field 80x60, ship 12/5). Textbook 4.2 pp 141-143. |
 
 ## Quizzes
 | Topic | Status |
