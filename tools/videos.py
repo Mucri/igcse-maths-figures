@@ -246,4 +246,13 @@ V = {
      dict(id='5oGFVc7Dbn8', title='How to Plot Points on a Coordinate Plane (All 4 Quadrants)', channel='GoTutor Math', length='4:30',
           section='2. Reading and Plotting Points', look=''),
  ],
+ # L33 checked 6 Dec 2026 in Chrome (lengthSeconds, playableInEmbed true, status OK).
+ 33: [
+     dict(id='X7D6b_kxqZE', title='Finding The Gradient Of A Straight Line - FuseSchool', channel='FuseSchool - Global Education', length='4:21',
+          section='1. What the Gradient Measures', look=''),
+     dict(id='zVSq5b3PPfY', title='GCSE Maths - How to Find the Gradient of a Straight Line', channel='Cognito', length='6:48',
+          section='2. Finding the Gradient from a Grid', look=''),
+     dict(id='T0g6M0YlXvk', title='GCSE Maths - How to Find the Gradient Using the Coordinates of Two Points', channel='Cognito', length='4:50',
+          section='3. Gradient from Two Points (Extended)', look=''),
+ ],
 }

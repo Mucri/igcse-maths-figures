@@ -37,6 +37,7 @@ Pace: 15 lessons per day (Africa/Nairobi date; raised from 10 on 5 Dec 2026). Th
 | 30 Functions | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | E2.13 only (p 42). Key Terms for Topic 2. Syllabus example fg(x) for f(x) = 3/(x + 2), g(x) = (3x + 5)² used. |
 | 31 Coordinates | done 6 Dec 2026 | 2 checked 6 Dec (Chrome) | C3.1/E3.1 (p 20, 43). Article's textbook pg 246-253 is Section 7.4; cited Section 7.1 pp 239-240 by page. Distance between points only previewed (Lesson 34). |
 | 32 Drawing Linear Graphs | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C3.2/E3.2 (p 20, 43); Core and Extended notes differ (Core: y = mx + c or a table). Article's textbook pg 254-255 is Section 7.5; cited 7.1 and 7.3. Article practice 'line through (1, 3) and (3, -1)' kept for Lesson 35. |
+| 33 Gradient of Linear Graphs | done 6 Dec 2026 | 3 checked 6 Dec (Chrome) | C3.3/E3.3 (p 20, 43). Core: from a grid only; E adds two points. Textbook Section 7.2 pp 241-242 (matches the article). Article's practice items used (Q1, Q2). |
 
 ## Quizzes
 | Topic | Status |
